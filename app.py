@@ -8,23 +8,36 @@ for widget in ("active","photometry","quality_filter","bins"):
     if widget in s:
         s[widget]=s[widget]
 st.markdown("""<style>
-.block-container{padding-top:2.3rem;max-width:1460px}
+.block-container{padding-top:4rem;max-width:1460px}
 [data-testid=stMetric]{background:#132236;border:1px solid #233951;border-radius:12px;padding:12px 16px}
 [data-testid=stMetricValue]{font-size:1.55rem}
 h1,h2,h3{letter-spacing:-.035em}
 .eyebrow{color:#63d7c9;letter-spacing:.18em;font:bold 12px monospace}
 </style>""",unsafe_allow_html=True)
 pages=["Dashboard","Observation explorer","Light curves","Observation gaps","Transit detection","Model laboratory","Injection & recovery","Literature","Scientific reports","Sector comparison","Start here","Research results","Phase 13 · Local model","Phase 14 · 50 stars"]
+navigation = [pages[10],"Planet hunter","500-star validation",pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]]
+def open_section():
+    s.page = s.section_picker
+
 with st.sidebar:
     st.markdown('<div class="eyebrow">TESS  /  RESEARCH</div>',unsafe_allow_html=True)
-    st.header("Gap-aware\nexoplanet detection")
-    page=st.radio("Workspace",[pages[10],"Planet hunter","500-star validation",pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]],label_visibility="collapsed",key="page")
+    st.subheader("Gap-aware exoplanet detection")
+    st.caption(f"{len(navigation)} sections · Scroll here for more")
+    page=st.radio("Workspace",navigation,label_visibility="collapsed",key="page")
     st.divider()
     st.caption("Public app · TESS photometry")
     st.caption("Download your work before leaving. Files from this session are temporary.")
     st.markdown("[MAST](https://mast.stsci.edu/)  ·  [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)")
-st.markdown('<div class="eyebrow">GAP-AWARE EXOPLANET DETECTION</div>',unsafe_allow_html=True)
-st.title(page)
+# Mirror sidebar navigation, including programmatic jumps from the guided searches.
+if s.get("section_picker") != page:
+    s.section_picker = page
+heading, picker = st.columns([3, 2], vertical_alignment="center")
+with heading:
+    st.markdown('<div class="eyebrow">GAP-AWARE EXOPLANET DETECTION</div>',unsafe_allow_html=True)
+    st.title(page)
+with picker:
+    st.selectbox(f"Go to section · {len(navigation)} pages", navigation,
+                 key="section_picker", on_change=open_section)
 import json
 import numpy as np
 import pandas as pd
