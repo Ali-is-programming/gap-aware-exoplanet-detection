@@ -1,0 +1,7 @@
+method,against,stars,difference,lower,upper,paired_sign_p
+Local GLS,BLS,6,0.1875,0.020833333333333332,0.35468749999999244,0.25
+Local GLS,Segment,6,0.1875,0.020833333333333332,0.35468749999999244,0.25
+Local GLS,TLS,6,0.0,0.0,0.0,1.0
+Local GLS,Median BLS,6,0.0,0.0,0.0,1.0
+Local GLS,Local WLS,6,0.0,0.0,0.0,1.0
+Local GLS,Unsplit GLS,6,0.0,0.0,0.0,1.0

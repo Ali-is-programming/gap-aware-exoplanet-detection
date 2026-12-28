@@ -1,0 +1,49 @@
+scenario,outcome,reference,stars,local_only,reference_only,difference,low,high,exact_two_sided
+between,recovered,BLS,50,10,1,0.18,0.06,0.3,0.01171875
+between,recovered,Segment,50,10,1,0.18,0.06,0.3,0.01171875
+between,recovered,TLS,50,4,0,0.08,0.02,0.16,0.125
+between,recovered,Median BLS,50,2,2,0.0,-0.08,0.08,1.0
+between,recovered,Local WLS,50,0,0,0.0,0.0,0.0,1.0
+between,recovered,Unsplit GLS,50,0,0,0.0,0.0,0.0,1.0
+between,alert,BLS,50,9,3,0.12,-0.02,0.26,0.14599609375
+between,alert,Segment,50,9,3,0.12,-0.02,0.26,0.14599609375
+between,alert,TLS,50,9,1,0.16,0.04,0.28,0.021484375
+between,alert,Median BLS,50,2,9,-0.14,-0.26,-0.02,0.0654296875
+between,alert,Local WLS,50,0,2,-0.04,-0.1,0.0,0.5
+between,alert,Unsplit GLS,50,0,0,0.0,0.0,0.0,1.0
+partial,recovered,BLS,50,13,2,0.22,0.08,0.36,0.00738525390625
+partial,recovered,Segment,50,13,2,0.22,0.08,0.36,0.00738525390625
+partial,recovered,TLS,50,5,0,0.1,0.02,0.18,0.0625
+partial,recovered,Median BLS,50,2,2,0.0,-0.08,0.08,1.0
+partial,recovered,Local WLS,50,1,0,0.02,0.0,0.06,1.0
+partial,recovered,Unsplit GLS,50,1,0,0.02,0.0,0.06,1.0
+partial,alert,BLS,50,10,3,0.14,0.0,0.28,0.09228515625
+partial,alert,Segment,50,10,3,0.14,0.0,0.28,0.09228515625
+partial,alert,TLS,50,10,1,0.18,0.06,0.3,0.01171875
+partial,alert,Median BLS,50,3,8,-0.1,-0.22,0.02,0.2265625
+partial,alert,Local WLS,50,0,1,-0.02,-0.06,0.0,1.0
+partial,alert,Unsplit GLS,50,0,0,0.0,0.0,0.0,1.0
+step750,recovered,BLS,50,13,2,0.22,0.08,0.36,0.00738525390625
+step750,recovered,Segment,50,13,2,0.22,0.08,0.36,0.00738525390625
+step750,recovered,TLS,45,20,0,0.4444444444444444,0.28888888888888886,0.6,1.9073486328125e-06
+step750,recovered,Median BLS,50,2,2,0.0,-0.08,0.08,1.0
+step750,recovered,Local WLS,50,1,0,0.02,0.0,0.06,1.0
+step750,recovered,Unsplit GLS,50,1,0,0.02,0.0,0.06,1.0
+step750,alert,BLS,50,9,3,0.12,-0.02,0.26,0.14599609375
+step750,alert,Segment,50,10,3,0.14,0.0,0.28,0.09228515625
+step750,alert,TLS,41,6,15,-0.21951219512195122,-0.4146341463414634,0.0,0.0783538818359375
+step750,alert,Median BLS,50,3,8,-0.1,-0.22,0.02,0.2265625
+step750,alert,Local WLS,50,0,1,-0.02,-0.06,0.0,1.0
+step750,alert,Unsplit GLS,50,1,0,0.02,0.0,0.06,1.0
+step1500,recovered,BLS,50,14,1,0.26,0.14,0.4,0.0009765625
+step1500,recovered,Segment,50,15,2,0.26,0.12,0.4,0.002349853515625
+step1500,recovered,TLS,37,13,0,0.35135135135135137,0.21621621621621623,0.5135135135135135,0.000244140625
+step1500,recovered,Median BLS,50,2,2,0.0,-0.08,0.08,1.0
+step1500,recovered,Local WLS,50,1,0,0.02,0.0,0.06,1.0
+step1500,recovered,Unsplit GLS,50,2,1,0.02,-0.04,0.08,1.0
+step1500,alert,BLS,50,7,5,0.04,-0.1,0.18,0.7744140625
+step1500,alert,Segment,50,10,3,0.14,0.0,0.28,0.09228515625
+step1500,alert,TLS,36,6,17,-0.3055555555555556,-0.5277777777777778,-0.05555555555555555,0.03468966484069824
+step1500,alert,Median BLS,50,3,8,-0.1,-0.22,0.02,0.2265625
+step1500,alert,Local WLS,50,0,1,-0.02,-0.06,0.0,1.0
+step1500,alert,Unsplit GLS,50,0,1,-0.02,-0.06,0.0,1.0
