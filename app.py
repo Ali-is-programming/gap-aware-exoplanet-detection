@@ -18,7 +18,7 @@ pages=["Dashboard","Observation explorer","Light curves","Observation gaps","Tra
 with st.sidebar:
     st.markdown('<div class="eyebrow">TESS  /  RESEARCH</div>',unsafe_allow_html=True)
     st.header("Gap-aware\nexoplanet detection")
-    page=st.radio("Workspace",[pages[10],pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]],label_visibility="collapsed",key="page")
+    page=st.radio("Workspace",[pages[10],"Planet hunter","500-star validation",pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]],label_visibility="collapsed",key="page")
     st.divider()
     st.caption("Public app · TESS photometry")
     st.caption("Download your work before leaving. Files from this session are temporary.")
@@ -57,6 +57,10 @@ def show_experiment(df):
     download(stats,"summary.csv")
 
 from src.guide import lesson,findings,go
+if page in ("Planet hunter","500-star validation"):
+    from src.research_view import hunt,board
+    (hunt if page=="Planet hunter" else board)(graph,download)
+    st.stop()
 if page==pages[13]:
     from src.validation_view import render
     render(graph,download)
@@ -98,7 +102,7 @@ if page==pages[1]:
     st.caption("The public version uses Astroquery. Up to ten extra products can be added in each session.")
     with st.form("search"):
         a,b=st.columns([3,1])
-        target=a.text_input("TIC number","TIC 100100827",max_chars=16)
+        target=a.text_input("TIC number",f"TIC {s.get('target_hint',100100827)}",max_chars=16)
         sector=b.number_input("Sector · 0 for all",0,999,0)
         if st.form_submit_button("Search MAST",type="primary"):
             s.pop("products",None)

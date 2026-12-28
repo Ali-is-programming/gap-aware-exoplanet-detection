@@ -1,0 +1,42 @@
+tic,sector,period,hours,ppm,archive_snr,transits,matches,double,assessment
+147340930,36,4.31166,2.94729,9020.37,56.84509,6,1,False,Nearby TOI at similar period
+941996822,36,2.14493,3.316,10332.2,45.18393,10,1,False,Nearby TOI at similar period
+98796342,31,5.35864,1.35701,2126.51,15.4613,4,2,False,Period matches nearby TOI-455.01. Check source contamination.
+27986137,107,3.43898,1.94236,12709.7,31.58857,6,1,False,ExoFOP has an existing entry in the planet or candidate fields. Only one SPOC 120 s sector returned. No follow-up fit.
+36594985,66,0.988162,1.79734,8308.79,30.93407,22,1,False,Half-cycle dip needs review
+294329266,36,9.75459,1.26509,19006.9,14.83221,2,1,False,Period not independently recovered
+272550631,36,5.04019,3.00949,7204.3,17.75294,4,1,False,Period not independently recovered
+152479307,36,5.69374,2.68093,7200.29,13.49081,4,1,False,Period not independently recovered
+143235267,107,9.4692,2.1068,5299.44,13.40446,2,1,False,Best periods near 0.84 d in all three visits instead of 9.47 d. Few sampled events.
+175491080,107,8.14683,1.5655,3627.35,16.5245,3,1,False,A large event in sector 107 does not recur consistently.
+159923666,107,8.06927,5.12775,3597.18,13.09962,3,1,False,Sector 106 gives brightening at the predicted dips. Different period favored in each visit.
+349192028,36,9.97132,2.6717,12134.4,21.80936,2,1,False,Period not independently recovered
+94984950,66,8.01315,3.6802,953.033,12.89579,3,1,False,Already listed on ExoFOP
+95250735,107,1.47418,3.44119,308.664,12.06905,16,1,False,Sixteen positive windows in sector 107. Much weaker in sectors 6 and 33. A free timing search also changes the best period.
+78893174,108,8.20797,3.37111,922.678,14.76567,3,1,False,Three dips in sector 108. Predicted events average near zero in sector 109. Free timing finds a different phase and duration.
+308243463,107,9.5487,1.12933,19744.8,11.79779,2,1,False,Sector 107 depth is driven by a very large event. A different period near 1.19 d dominates all visits.
+114851071,107,8.74769,1.87357,4582.3,11.7763,3,1,False,Only one usable window in sector 107. No stable earlier match.
+675054894,66,4.94094,2.23075,4975.79,11.53922,5,1,False,Nearby TOI at similar period
+250363198,108,8.88975,1.47124,10717.3,10.96463,3,1,False,Strong 1.316 d variability. Mixed event depths at 8.89 d.
+278024057,31,9.35729,5.35667,2528.86,10.56438,2,1,False,Period not independently recovered
+44790652,107,7.53941,2.60906,11631.2,10.52894,4,1,False,Peaks around 0.89 d dominate. The proposed 7.54 d depth changes sign.
+457512814,36,1.61215,2.92398,2286.11,10.26059,14,1,False,Period not independently recovered
+31281820,108,1.06671,1.43791,7574.6,12.80601,18,1,False,Primary and half-phase depths vary strongly between sectors.
+150359500,66,5.65206,1.40337,3895.98,10.23268,3,1,False,Period not independently recovered
+294194145,66,3.65606,1.58429,6628.6,18.97931,6,1,False,Already listed on ExoFOP
+100777591,107,8.76917,1.34626,13494.5,9.756764,2,1,False,Strong 0.86 d variability. Mixed results at 8.77 d.
+399947148,31,7.14532,4.82745,653.563,9.44612,4,1,False,Only one visit checked
+87775884,66,6.86249,5.38341,1625.23,12.88186,3,1,False,Already listed on ExoFOP
+310106386,66,4.51845,1.28019,2262.19,9.411547,4,1,False,Period not independently recovered
+176796994,31,8.79862,3.05346,1644.73,9.314483,3,1,False,Only one visit checked
+380838333,66,1.52681,2.52396,4324.4,10.95132,14,1,False,Only one visit checked
+294754396,66,7.77334,1.19535,4953.31,9.033348,2,1,False,Period not independently recovered
+38022287,107,8.99186,1.38353,9371.59,10.97091,2,1,False,Only one SPOC 120 s sector returned. No independent sector check.
+458856514,36,6.07682,4.84479,9426.58,10.90818,4,1,False,Nearby TOI at similar period
+27365205,66,1.09976,3.49514,689.924,9.268155,21,1,False,Only one visit checked
+302040469,36,1.35667,1.80087,1326.72,11.31797,16,1,False,Already listed on ExoFOP
+167526477,36,1.05504,3.39131,176.231,9.81209,21,1,False,Period not independently recovered
+447593079,36,0.775108,2.50343,1034.63,10.6492,29,1,True,Half-cycle dip needs review
+170766490,108,9.43767,3.63663,2993.99,9.913089,3,1,True,"Dips in sector 108, but brightenings in sectors 106 and 107."
+141975926,36,9.9814,3.47468,9110.56,9.597757,2,1,True,Period not independently recovered
+62280889,66,4.83155,3.51499,8413.56,12.78114,5,1,True,Period not independently recovered

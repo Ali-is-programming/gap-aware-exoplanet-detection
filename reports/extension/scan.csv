@@ -1,0 +1,501 @@
+tic,sector,period,hours,ppm,adj_snr,events,positive,half,odd_even_z,review,assessment
+140141922,31,4.35754348,4.03125,204792.471,3427.10418,5,5,46.0266627,23.608789,"odd/even unresolved, depth or duration","odd/even unresolved, depth or duration"
+126700850,27,9.65030144,4.03125,8983.73764,121.305907,2,2,135.410677,,"few windows, variable depth, odd/even unresolved","few windows, variable depth, odd/even unresolved"
+138973933,22,7.50653225,4.03125,1806.53148,25.9015671,4,2,-164.616792,15.8044175,"few windows, inconsistent events, variable depth, odd/even unresolved","few windows, inconsistent events, variable depth, odd/even unresolved"
+330636181,45,8.52711204,4.03125,3184.44721,21.8771189,2,2,21.4251036,,"few windows, variable depth, odd/even unresolved","few windows, variable depth, odd/even unresolved"
+304499849,41,0.787642505,2.53125,3153.65742,21.4541231,32,32,-2975.05484,0.136124469,depth or duration,depth or duration
+33742828,6,0.753107094,1.5,863.230098,21.1955764,27,27,642.738233,0.0130683283,half-cycle dip,half-cycle dip
+198188047,18,0.807935275,4.96875,1846.6033,19.983755,22,20,1578.8638,0.30670293,"half-cycle dip, depth or duration","half-cycle dip, depth or duration"
+255562201,6,0.773512912,4.03125,679.78893,19.5985517,25,23,654.755282,0.937176581,"half-cycle dip, depth or duration","half-cycle dip, depth or duration"
+229970818,18,5.85124331,0.75,674.856859,19.4218981,1,1,165.17717,,"few windows, inconsistent events, odd/even unresolved","few windows, inconsistent events, odd/even unresolved"
+376297139,18,1.39494224,4.96875,2642.90179,19.4167622,14,14,516.073484,0.575837498,depth or duration,depth or duration
+159511448,41,0.773802106,4.96875,551.47816,17.8267456,32,24,-356.47416,0.506744574,"inconsistent events, depth or duration","inconsistent events, depth or duration"
+260476635,6,1.14255484,4.96875,1089.37866,17.7349384,17,17,1023.87581,0.519186372,"half-cycle dip, depth or duration","half-cycle dip, depth or duration"
+349766899,27,0.906087816,3,1376.63785,17.0461956,21,20,-1131.67756,0.0881795278,depth or duration,depth or duration
+23500817,10,0.923471995,3,900.113601,16.962758,22,22,-839.797567,0.467939771,depth or duration,depth or duration
+322777606,36,8.48342277,1.03125,360.439948,16.7085455,2,2,168.179669,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+350434446,6,6.6342964,1.96875,390.73366,16.6887618,2,2,-27.0827423,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+357720149,41,1.5961068,4.96875,867.827905,16.3013718,15,14,-129.703901,0.27778871,depth or duration,depth or duration
+370040241,6,0.975024441,4.96875,604.613421,15.8308525,20,15,-683.908175,0.172332211,"inconsistent events, depth or duration","inconsistent events, depth or duration"
+169252305,45,5.53810853,4.03125,1343.96555,15.689639,4,4,-185.418816,0.503239152,few windows,few windows
+382068914,36,0.979407672,4.03125,713.736269,15.5310314,21,18,221.028721,0.873179862,depth or duration,depth or duration
+438152268,45,2.02918069,4.96875,1372.74378,15.5199385,11,10,101.594607,0.291806648,review,Period not independently recovered
+95436972,45,9.69550818,2.53125,839.100568,15.4619589,2,2,19.7857921,,"few windows, variable depth, odd/even unresolved","few windows, variable depth, odd/even unresolved"
+17449740,41,6.26290316,4.03125,2470.80063,15.2922749,4,4,83.4847925,0.399878749,few windows,few windows
+4299179,45,9.89245792,4.96875,2184.60938,14.9968385,2,2,-77.5020634,,"few windows, variable depth, odd/even unresolved","few windows, variable depth, odd/even unresolved"
+68212466,45,5.62082962,1.96875,1084.49842,14.7587813,3,2,-350.544371,,"few windows, inconsistent events, variable depth, odd/even unresolved","few windows, inconsistent events, variable depth, odd/even unresolved"
+421999537,27,0.728199783,1.5,692.782353,14.5800747,32,32,715.716085,1.37686142,half-cycle dip,half-cycle dip
+307986909,41,1.10180297,4.96875,420.379588,14.5715845,23,21,-269.919445,0.77932264,depth or duration,depth or duration
+230081493,41,3.41692999,4.96875,820.212722,14.2634607,6,6,-253.004922,0.239971212,review,Period not independently recovered
+103685050,41,0.881956059,1.03125,2999.94607,13.6697865,30,30,-2986.1449,0.520754373,review,Period not independently recovered
+150430829,10,6.42325597,3,915.961892,13.5846258,4,4,-155.015045,0.184745117,few windows,few windows
+287193769,41,0.889346052,4.96875,894.481261,13.0749486,28,23,-944.195193,0.66846987,depth or duration,depth or duration
+44897672,31,6.3058363,2.53125,607.558932,12.8477416,3,3,-141.861539,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+289268310,18,9.85712274,2.53125,190.558849,12.7292786,1,1,48.2272804,,"few windows, inconsistent events, odd/even unresolved","few windows, inconsistent events, odd/even unresolved"
+149347296,10,8.57125363,1.96875,848.08107,12.4256517,2,2,-104.807752,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+167012000,36,7.16233941,4.96875,1522.96914,12.3616461,3,3,-4.13789038,,"few windows, variable depth, odd/even unresolved","few windows, variable depth, odd/even unresolved"
+144401727,22,1.23732829,4.96875,490.795515,12.3530372,19,18,-411.783686,0.149470399,depth or duration,depth or duration
+422966138,31,8.81774245,2.53125,360.59194,12.3098565,2,2,242.876256,,"few windows, odd/even unresolved, half-cycle dip","few windows, odd/even unresolved, half-cycle dip"
+350441239,45,9.36643107,3,854.646211,12.2546385,3,3,-56.1300488,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+136557437,41,8.58013685,4.03125,2090.97538,12.245151,2,2,-76.9214502,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+294626591,31,9.01948151,3,882.61203,11.9415078,3,3,-97.003965,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+339860200,36,1.30892838,4.03125,499.404222,11.8933332,16,15,464.374674,0.304788108,"half-cycle dip, depth or duration","half-cycle dip, depth or duration"
+165449212,22,1.39400271,2.53125,464.458961,11.7584279,17,13,-217.583728,0.35455878,inconsistent events,inconsistent events
+349484595,10,2.31972305,4.96875,515.263008,11.696819,10,10,-132.773993,1.95151385,review,Broad brightness wave in sectors 9 to 11. A smooth sinusoid fits better than a transit box.
+296942819,36,1.21713631,4.03125,399.923609,11.6773889,17,17,301.507517,0.171355969,"half-cycle dip, depth or duration","half-cycle dip, depth or duration"
+377061908,31,9.00966579,4.03125,1061.6527,11.6233071,3,3,-69.3862228,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+175261957,45,6.14665496,2.53125,508.058715,11.5122631,2,2,79.6590542,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+350343735,27,0.812056229,4.03125,279.823146,11.4510064,28,24,55.6474847,0.491136525,depth or duration,depth or duration
+372913517,10,0.86247726,4.96875,336.890057,11.4228845,24,23,292.00737,0.817054634,"half-cycle dip, depth or duration","half-cycle dip, depth or duration"
+148910632,41,0.700236829,4.03125,278.657914,11.3706438,35,30,259.063269,0.319984459,"half-cycle dip, depth or duration","half-cycle dip, depth or duration"
+170786870,31,5.69428523,2.53125,691.615171,11.139351,4,4,-242.894118,1.10314164,few windows,few windows
+417931217,14,8.26326804,4.03125,746.345653,11.0819782,3,3,82.8148666,,"few windows, odd/even unresolved","few windows, odd/even unresolved"
+147672206,41,1.01569591,4.96875,316.553617,11.0357364,25,19,-282.182896,0.97043365,"inconsistent events, depth or duration","inconsistent events, depth or duration"
+144603165,10,8.61585461,3,806.846683,10.766213,3,3,-38.0810536,,"few windows, variable depth, odd/even unresolved","few windows, variable depth, odd/even unresolved"
+28782834,18,0.90807553,4.96875,270.167156,10.63881,22,20,-13.7226151,0.303173543,depth or duration,depth or duration
+166176593,14,1.24777163,4.03125,389.408542,10.4914782,16,13,72.4397461,0.505527851,depth or duration,depth or duration
+233569141,41,9.7987884,4.03125,474.690658,10.2369511,3,3,50.821372,,"few windows, variable depth, odd/even unresolved","few windows, variable depth, odd/even unresolved"
+332724427,10,0.7,4.96875,235.061147,9.99113737,30,27,-164.081455,1.29035975,depth or duration,depth or duration
+91555400,31,7.13763917,1.03125,1937.42315,9.95842165,3,3,-57.78118,,"few windows, variable depth, odd/even unresolved","few windows, variable depth, odd/even unresolved"
+37204813,6,8.76174978,2.53125,292.329527,9.81757772,1,1,14.9856631,,"few windows, inconsistent events, odd/even unresolved","few windows, inconsistent events, odd/even unresolved"
+129816599,18,9.38767299,1.5,297.664521,9.64897256,1,1,-38.6546475,,"few windows, inconsistent events, odd/even unresolved","few windows, inconsistent events, odd/even unresolved"
+280074757,18,0.725837547,1.96875,397.687128,9.57143851,28,28,-283.592603,0.583329964,depth or duration,depth or duration
+272235688,6,8.86495262,0.75,262.895737,9.41145494,1,1,69.6774815,,"few windows, inconsistent events, odd/even unresolved","few windows, inconsistent events, odd/even unresolved"
+141334793,10,0.73681954,1.03125,219.710243,9.35238816,28,23,27.5036187,0.31231484,review,Depth varies across visits
+1201330483,22,9.2512977,1.03125,448.136557,9.30160242,2,2,151.617654,,"few windows, variable depth, odd/even unresolved","few windows, variable depth, odd/even unresolved"
+463520900,10,4.24145435,3,434.065183,9.12859784,5,5,130.100711,0.13710271,review,Period not independently recovered
+282843213,41,0.998665299,4.96875,178.290889,9.12320506,26,23,-88.0072746,0.271992147,depth or duration,depth or duration
+416444619,14,0.996141863,4.96875,366.663317,8.90664484,24,22,-160.411543,0.195529104,"low contrast, depth or duration","low contrast, depth or duration"
+219405418,31,7.24380927,3,829.775401,8.8197074,2,2,-73.3012512,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+77320441,18,9.16932641,2.53125,529.584581,8.81849672,2,2,-56.9519237,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+423926057,18,7.02260207,1.5,519.913216,8.76994969,3,3,-92.2164019,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+289316226,14,6.23930308,3,476.934324,8.72408819,4,4,-9.58366913,3.94208226,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+263633507,41,2.99644286,3,337.984925,8.71991593,8,7,63.6747857,0.192383079,"low contrast, variable depth","low contrast, variable depth"
+272468672,10,6.32994335,0.75,477.559677,8.63323014,2,2,-15.216127,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+293064504,18,9.89245792,1.96875,273.513442,8.5993654,2,2,169.814781,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+392569402,18,9.89245792,3,295.591108,8.54339744,1,1,91.8861232,,"low contrast, few windows, inconsistent events, odd/even unresolved","low contrast, few windows, inconsistent events, odd/even unresolved"
+38160654,36,8.94154947,2.53125,274.886746,8.53754138,2,2,-127.569461,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+198316044,14,0.925433341,4.03125,194.200562,8.52532878,25,21,-108.154989,0.768592422,"low contrast, depth or duration","low contrast, depth or duration"
+141752883,6,9.13896044,1.96875,494.541576,8.49139609,2,2,-51.5337406,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+350140092,31,0.710940429,4.96875,144.589768,8.42357618,31,22,-73.8606872,1.15937501,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+308179070,10,8.16546648,4.03125,826.386571,8.28710094,3,3,-400.399038,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+463720499,36,0.76169908,4.96875,254.891475,8.28173846,30,26,-197.715952,0.106770313,"low contrast, depth or duration","low contrast, depth or duration"
+457403514,10,7.13149071,2.53125,610.633095,8.23305233,4,4,78.9715223,0.63822468,"low contrast, few windows","low contrast, few windows"
+270782970,14,7.17475375,1.5,862.962443,8.16063883,2,2,483.183973,,"low contrast, few windows, odd/even unresolved, half-cycle dip","low contrast, few windows, odd/even unresolved, half-cycle dip"
+293164833,31,7.56138042,4.96875,683.351675,8.13060236,2,2,135.779005,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+39166018,6,2.37291427,3,406.012628,8.08022631,8,8,-17.7370831,0.308649385,low contrast,low contrast
+389251539,45,0.916418596,4.96875,174.075509,7.95310864,24,22,-148.807513,0.322887603,"low contrast, depth or duration","low contrast, depth or duration"
+433283001,18,3.01499411,3,486.419845,7.86846495,7,7,81.8526879,0.534130596,low contrast,low contrast
+229675950,14,0.778239261,4.03125,148.216323,7.85925667,32,29,7.63951017,1.48291428,"low contrast, depth or duration","low contrast, depth or duration"
+279403484,31,6.29624481,3,298.769564,7.78972688,3,3,21.3805425,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+302203338,45,9.39833012,4.03125,678.234342,7.77130661,2,2,-47.2287432,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+356895908,18,5.56416353,1.5,279.582466,7.73248521,3,3,-71.7343213,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+198182923,22,7.03453632,1.96875,448.346175,7.62358704,3,3,-280.471014,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+34719374,27,6.3058363,2.53125,692.888907,7.55187407,2,2,69.9143698,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+325525231,27,6.9227726,3,602.450746,7.48628123,3,3,-124.287385,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+33740328,6,0.738067621,4.03125,134.527601,7.41683441,27,22,-95.0124794,0.0766422039,"low contrast, depth or duration","low contrast, depth or duration"
+280068769,18,4.20483217,3,319.127755,7.33174613,5,5,32.7689733,0.203176736,low contrast,low contrast
+167749916,6,9.18968275,1.5,430.677864,7.31589246,1,1,158.25482,,"low contrast, few windows, inconsistent events, odd/even unresolved, half-cycle dip","low contrast, few windows, inconsistent events, odd/even unresolved, half-cycle dip"
+341311409,27,0.775905246,1.5,100.063794,7.26923347,30,26,30.6710839,0.174614928,low contrast,low contrast
+106530164,10,0.839902257,4.96875,206.692394,7.2665274,23,18,-143.282787,0.472107101,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+452038007,10,0.966487453,4.03125,178.379124,7.20418063,20,19,14.3578196,0.790155375,"low contrast, depth or duration","low contrast, depth or duration"
+162923643,10,1.41982252,2.53125,169.726453,7.19135137,14,12,-40.7039813,2.41847713,low contrast,low contrast
+167249373,36,7.03453632,2.53125,1073.24377,7.18357998,3,3,320.114837,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+307923655,10,1.53570745,3,486.113598,7.11712519,14,14,-10.3029903,0.719036409,low contrast,low contrast
+164730199,14,0.822136489,2.53125,178.369358,7.1092317,32,26,-42.7474195,1.85663402,"low contrast, depth or duration","low contrast, depth or duration"
+148931181,41,0.725837547,4.96875,151.832165,7.09419722,34,26,-70.2295151,1.04559097,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+359632304,18,9.27202004,1.96875,260.739942,7.05793072,1,1,22.6719619,,"low contrast, few windows, inconsistent events, odd/even unresolved","low contrast, few windows, inconsistent events, odd/even unresolved"
+49785971,31,7.22484446,1.96875,704.950067,6.94090973,2,2,-140.610979,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+373462311,18,9.29283542,1.5,266.295184,6.89551726,2,2,-113.713066,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+416117918,14,4.67233061,1.96875,618.666698,6.86162062,5,5,27.7446794,0.22356634,low contrast,low contrast
+328433308,31,7.36627089,2.53125,642.324483,6.84836908,2,2,73.6202269,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+398357075,18,5.95220793,1.96875,377.976142,6.83631063,3,3,-34.0168345,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+335768275,14,2.44871542,4.03125,271.637384,6.82658901,10,8,-17.53913,1.70603582,low contrast,low contrast
+288298724,18,9.75261571,4.03125,313.538927,6.80875505,2,2,-134.112155,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+152774654,36,6.17876718,0.75,390.377466,6.79048212,2,2,-126.563657,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+349972562,10,9.78720429,0.75,290.15292,6.75795932,2,2,40.8722397,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+220407213,36,8.83656605,1.03125,404.275878,6.68788732,2,2,-155.263655,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+163359309,36,0.834147694,4.03125,114.111647,6.66830085,24,22,-61.9670987,0.888069687,"low contrast, depth or duration","low contrast, depth or duration"
+19027824,45,8.82714422,0.75,505.294767,6.66248915,2,2,88.9717184,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+31962935,36,2.04219506,0.75,244.141944,6.65680492,10,10,4.57820911,0.342472032,low contrast,low contrast
+231314747,6,1.26705955,3,149.783027,6.62262819,16,15,-67.9444217,0.169144195,low contrast,low contrast
+77042237,22,1.43210285,1.03125,311.262579,6.62187308,16,15,-54.3158629,1.1808327,low contrast,low contrast
+219791385,18,2.45306885,1.5,294.012325,6.59895949,8,7,-19.8406599,0.475617049,low contrast,low contrast
+21226964,41,3.00078729,4.03125,262.871053,6.57754016,8,8,-61.4571298,0.769033483,low contrast,low contrast
+148969888,41,0.730448527,4.96875,143.434748,6.57076615,34,23,-46.8212426,0.428906544,"low contrast, inconsistent events, variable depth, depth or duration","low contrast, inconsistent events, variable depth, depth or duration"
+302306402,45,9.09878396,3,390.76121,6.56096856,2,2,43.2956227,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+220457739,36,1.04770199,2.53125,127.208438,6.54876295,20,15,15.8548688,0.458162424,"low contrast, inconsistent events","low contrast, inconsistent events"
+86178904,22,8.651871,3,228.347558,6.52627843,3,3,-76.3462211,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+11210189,41,6.61838531,4.03125,372.428125,6.51515764,3,3,60.6422524,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+177034213,36,0.743369411,4.03125,106.176809,6.49884617,28,22,-23.6874527,1.11200431,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+232981185,22,0.804324525,4.96875,120.5477,6.49866649,28,22,-84.1564379,0.494639207,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+224604943,22,7.02260207,2.53125,278.012399,6.47790318,2,2,-19.0692846,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+462538669,22,8.98034642,1.03125,583.171415,6.47074554,2,2,-24.4476837,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+288514163,18,7.93080005,4.03125,242.105769,6.45450466,2,2,-25.7392244,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+334832268,22,1.12241729,0.75,290.319002,6.41195255,21,21,0.180286147,1.3182947,low contrast,low contrast
+142048691,6,2.96213509,1.5,266.023651,6.40880925,6,6,68.6905095,0.208025574,low contrast,low contrast
+288241123,18,8.88397854,1.96875,776.939224,6.39503373,2,2,5.99873857,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+183648954,36,1.77205197,3,145.178133,6.38430185,12,11,-59.3113461,1.37376449,low contrast,low contrast
+141480394,36,3.49925236,4.03125,307.635798,6.38065049,6,6,104.718974,1.16772899,low contrast,low contrast
+95747150,22,9.60551432,1.5,286.115899,6.37184318,2,2,58.6971531,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+353714824,45,0.804402677,4.03125,183.867687,6.37062958,28,25,148.716472,0.261296533,"low contrast, half-cycle dip, depth or duration","low contrast, half-cycle dip, depth or duration"
+330601317,45,8.56238879,4.96875,469.476738,6.36819183,2,2,-44.1398973,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+300293429,27,2.01485897,3,218.934282,6.34802543,9,9,-71.9693447,0.691573707,low contrast,low contrast
+260608820,31,0.981963391,2.53125,147.802888,6.34527447,23,21,-46.5707793,1.02129956,low contrast,low contrast
+342352824,36,0.790500401,1.5,234.051271,6.33948166,27,24,146.897154,1.35100613,"low contrast, half-cycle dip","low contrast, half-cycle dip"
+287087576,14,8.1735281,1.03125,736.658943,6.33299072,2,2,203.253659,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+279606581,18,7.95365798,1.96875,450.782611,6.31690145,3,3,29.2007716,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+261155876,27,2.63163651,4.96875,243.447669,6.25138943,8,8,-146.007452,0.409148602,low contrast,low contrast
+260820709,27,6.14665496,1.5,1560.72349,6.24924982,3,3,87.4517289,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+263637549,22,7.9613066,2.53125,566.838183,6.23713005,4,4,-41.5476084,0.165866287,"low contrast, few windows","low contrast, few windows"
+310381343,22,7.21225633,1.96875,331.1287,6.1764079,4,4,-107.138799,0.274230122,"low contrast, few windows","low contrast, few windows"
+285094436,22,1.14810054,1.96875,158.396127,6.15122486,19,18,-15.9543941,1.49662006,low contrast,low contrast
+91232312,27,6.1013551,1.5,351.901415,6.14562947,4,4,-40.2382942,0.916950348,"low contrast, few windows","low contrast, few windows"
+68044886,18,4.25234729,2.53125,260.955159,6.13346412,4,4,-25.1369345,0.174463069,"low contrast, few windows","low contrast, few windows"
+141770047,31,0.807856436,0.75,931.914037,6.11994142,28,26,-338.384293,0.936339892,low contrast,low contrast
+436870455,18,6.09686181,1.03125,393.22834,6.08468479,2,2,-68.4755774,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+341818047,22,1.66747521,1.03125,184.198293,6.07809325,15,13,-24.0427792,1.29100862,low contrast,low contrast
+238181554,10,2.03616774,1.96875,269.398066,6.05248323,10,10,30.1729585,1.32566441,low contrast,low contrast
+230089480,41,0.78206213,1.03125,100.464469,6.05130482,32,25,-46.112985,0.706888379,"low contrast, inconsistent events","low contrast, inconsistent events"
+38707774,6,8.50084464,2.53125,598.182091,6.05100915,2,2,209.907629,,"low contrast, few windows, odd/even unresolved, half-cycle dip","low contrast, few windows, odd/even unresolved, half-cycle dip"
+328348114,31,4.5291865,3,343.065352,6.03922181,5,5,29.1979097,2.54387524,low contrast,low contrast
+229974378,14,4.37596976,1.03125,435.435927,6.03414439,5,5,8.30889976,0.837927485,low contrast,low contrast
+148763751,22,9.74114045,1.5,660.881433,6.03054665,2,2,131.749323,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+156153592,41,2.97811851,3,255.068394,6.02632466,7,7,21.4228597,0.760466591,low contrast,low contrast
+229078168,31,0.95865338,0.75,195.817795,6.01307766,23,20,-9.42262439,0.129521935,low contrast,low contrast
+402132503,10,8.78965694,1.5,693.07881,5.98070363,3,2,57.4134613,,"low contrast, few windows, inconsistent events, variable depth, odd/even unresolved","low contrast, few windows, inconsistent events, variable depth, odd/even unresolved"
+323601584,45,1.18338439,1.96875,106.25956,5.97652728,19,16,-2.24675351,1.02331654,low contrast,low contrast
+232524691,14,2.75328994,1.5,348.262629,5.97273507,8,7,47.4572584,0.551789977,low contrast,low contrast
+254175729,27,6.56589517,3,451.97932,5.96602852,3,3,86.9578023,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+103946454,18,9.51717574,0.75,448.6909,5.96437609,3,3,-101.924895,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+237255067,14,9.27202004,4.03125,360.13146,5.94122186,3,3,-2.41576399,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+382201238,10,1.16884872,3,167.383272,5.93740849,16,12,-50.0355023,0.508189116,"low contrast, inconsistent events, variable depth","low contrast, inconsistent events, variable depth"
+143232298,6,6.62898421,2.53125,562.085992,5.91979312,2,2,101.297112,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+233576406,14,9.39833012,2.53125,535.346719,5.91151452,3,3,-125.533623,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+302303532,45,7.65223873,2.53125,850.643981,5.90183924,2,2,64.7113304,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+279217566,6,6.11939468,1.5,664.875305,5.87972355,2,2,-72.2569766,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+264005115,18,1.02946269,3,123.362668,5.87740907,20,16,-36.9999218,1.87696046,"low contrast, depth or duration","low contrast, depth or duration"
+260659364,6,6.65563057,1.5,437.225558,5.85719184,3,3,-12.9004905,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+355267840,27,2.68019884,1.96875,271.572237,5.85210017,8,8,0.132921385,0.291371487,low contrast,low contrast
+87281242,45,0.722165267,0.75,786.856661,5.84424157,30,24,49.7789983,1.1225413,low contrast,low contrast
+367655932,41,1.39119169,1.5,158.661044,5.84302512,18,13,53.419772,1.66126907,"low contrast, inconsistent events","low contrast, inconsistent events"
+53570109,22,2.51110531,1.5,334.074503,5.84011269,9,7,-82.5299896,0.56644698,"low contrast, inconsistent events","low contrast, inconsistent events"
+41587424,10,0.8716488,2.53125,172.517798,5.8358238,24,19,-9.38918756,0.173633393,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+71383848,31,6.74785276,0.75,429.218467,5.83070524,2,2,41.2737476,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+467323130,18,2.22257184,1.5,228.689927,5.82803154,10,10,-45.1209457,0.462165794,low contrast,low contrast
+141876342,22,1.00643524,0.75,264.466832,5.82187152,25,21,-13.8350317,0.186764131,low contrast,low contrast
+26414284,14,1.48209676,3,123.601991,5.81802265,17,15,-36.1051929,0.338422989,low contrast,low contrast
+195929798,41,1.30480245,0.75,1792.3267,5.81541767,19,18,530.573608,1.20086076,low contrast,low contrast
+322778313,36,6.13754125,1.5,583.88322,5.8090372,4,4,214.684472,0.0965854629,"low contrast, few windows","low contrast, few windows"
+206693459,31,2.21070192,0.75,318.293512,5.80400818,11,10,46.2184194,0.903718302,low contrast,low contrast
+372910329,10,6.14665496,0.75,485.139574,5.79954906,4,4,0.735805726,7.41913744,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+279055252,27,5.41140998,1.03125,589.923486,5.79247034,4,4,245.35576,0.615215504,"low contrast, few windows, half-cycle dip","low contrast, few windows, half-cycle dip"
+269766393,27,0.725455925,4.96875,71.3343104,5.78913204,31,22,32.987562,1.69334716,"low contrast, inconsistent events, variable depth, depth or duration","low contrast, inconsistent events, variable depth, depth or duration"
+329441464,14,6.99294284,1.03125,263.300443,5.76889719,2,2,-312.895397,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+219420096,6,8.47473858,3,367.632948,5.76161457,3,3,-90.3052457,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+298781653,18,7.73084183,0.75,618.103726,5.73949273,3,3,-76.1198283,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+202426143,14,4.65394473,1.5,298.705527,5.73482778,5,5,6.44431449,0.610484449,low contrast,low contrast
+229593279,14,0.876447266,4.03125,124.103245,5.71696132,29,23,-42.1618101,1.13904425,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+147687063,22,7.41243863,0.75,639.918938,5.71264394,4,4,190.193017,0.268128525,"low contrast, few windows","low contrast, few windows"
+271972256,27,5.69428523,0.75,329.853814,5.71016694,3,3,-113.592253,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+22035397,10,8.49212477,1.5,851.377281,5.71000073,3,3,10.6336931,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+335589537,36,0.911976765,0.75,322.351121,5.70011812,23,19,46.9026323,0.544058664,low contrast,low contrast
+4628640,31,8.3214085,1.03125,413.479513,5.69988744,2,2,-15.7865316,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+239497690,41,0.996141863,4.96875,100.931916,5.68673238,24,22,57.2872749,0.723307778,"low contrast, half-cycle dip, depth or duration","low contrast, half-cycle dip, depth or duration"
+307645155,45,5.41140998,1.5,419.610112,5.67742954,4,4,-90.5800364,0.299705804,"low contrast, few windows","low contrast, few windows"
+219429062,14,6.67172146,1.03125,351.38664,5.67482268,4,4,77.65458,1.16190319,"low contrast, few windows","low contrast, few windows"
+100794121,27,7.63107816,1.5,391.681515,5.67246048,3,3,-143.187224,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+194765818,41,1.98490817,0.75,429.620415,5.67240621,14,12,58.3933449,2.43361395,low contrast,low contrast
+139253365,45,5.80610375,1.96875,496.243933,5.65735181,4,4,7.84126843,2.3774042,"low contrast, few windows","low contrast, few windows"
+61715171,45,8.24680541,1.03125,323.912892,5.64275019,3,3,-181.806879,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+95342953,45,9.82203909,1.03125,291.365448,5.63346182,2,2,-54.8299018,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+388130597,31,8.60689732,1.96875,292.092801,5.63188813,2,2,3.04873232,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+462537423,45,5.2768906,3,247.60678,5.6317842,4,4,38.3226193,0.659146728,"low contrast, few windows","low contrast, few windows"
+424171520,41,1.11711636,4.96875,193.821249,5.62838623,22,21,-80.451623,0.00597717262,"low contrast, depth or duration","low contrast, depth or duration"
+427318442,18,2.97277157,1.5,193.464946,5.62696826,7,7,15.9164289,1.29338418,low contrast,low contrast
+371816421,22,0.950726878,0.75,282.670795,5.62527839,24,22,-2.7167009,0.855273735,low contrast,low contrast
+339891905,10,1.45016443,1.03125,177.593638,5.62356768,15,14,35.2287229,0.376999682,low contrast,low contrast
+284899802,14,1.07337536,3,133.167185,5.62131665,23,18,-64.6055068,0.0936175314,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+363532568,45,6.91121424,0.75,1110.79267,5.61945015,3,3,21.1060849,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+219879365,22,9.44120172,0.75,646.028687,5.61820338,2,2,-116.813346,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+364324070,31,7.84066723,1.03125,445.830556,5.61630047,4,4,-112.918646,1.26792736,"low contrast, few windows","low contrast, few windows"
+460305342,10,1.04059078,0.75,195.716238,5.6145838,21,18,118.554168,0.27498781,"low contrast, half-cycle dip","low contrast, half-cycle dip"
+100565259,27,5.07317234,1.5,312.063653,5.61306145,5,5,-83.9436709,0.236494368,low contrast,low contrast
+86037848,45,1.58540879,0.75,332.159689,5.59525984,15,13,42.6416798,1.38861877,low contrast,low contrast
+279052858,36,1.02133457,0.75,175.851467,5.590672,21,16,20.5159604,1.38524602,"low contrast, inconsistent events","low contrast, inconsistent events"
+302240346,45,8.4401789,1.96875,577.432532,5.58649362,3,3,-199.424045,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+352010373,14,7.92320991,3,466.065965,5.58594773,3,3,-51.7289182,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+423436636,36,1.45782526,0.75,349.605824,5.58412422,14,13,-55.794487,0.492971208,low contrast,low contrast
+138019589,18,3.85800258,3,350.186765,5.57837642,4,4,-79.8766816,1.85342642,"low contrast, few windows, variable depth","low contrast, few windows, variable depth"
+284190815,41,5.27352927,0.75,399.908962,5.57130792,5,5,108.273784,1.2616142,low contrast,low contrast
+231740238,36,1.41231393,4.96875,179.277223,5.56748073,15,11,-11.7528387,0.634562946,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+5627318,36,1.05706617,1.5,128.122827,5.5637459,20,17,-37.5483468,0.97295753,low contrast,low contrast
+198513151,22,7.37283104,0.75,478.841724,5.55766455,2,2,-51.0552527,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+176936142,31,2.37291427,1.5,233.922394,5.55660001,9,8,-109.316379,0.242600417,low contrast,low contrast
+237205344,18,0.906782526,1.5,150.824905,5.55358724,22,19,-7.17103908,0.270230327,low contrast,low contrast
+229787120,14,9.58327628,1.96875,421.264711,5.54793865,2,2,151.254666,,"low contrast, few windows, odd/even unresolved, half-cycle dip","low contrast, few windows, odd/even unresolved, half-cycle dip"
+200386243,6,9.26164728,1.03125,896.475442,5.54677291,2,2,-142.641823,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+126062393,18,2.52566075,4.03125,217.029086,5.52449486,7,7,-63.8585726,0.217395667,low contrast,low contrast
+170364115,6,2.89076785,1.5,225.47396,5.51684068,8,8,56.8010885,2.11369032,low contrast,low contrast
+149303766,27,0.918044554,4.96875,90.8625553,5.5168367,25,19,15.0334673,0.652379597,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+411994223,45,8.85547019,1.03125,388.750369,5.51620962,3,3,-68.0921161,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+198314276,22,8.29639128,1.03125,573.792377,5.5126849,2,2,7.23034272,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+94945309,31,3.49334616,0.75,234.208505,5.51026231,8,7,2.50199937,2.53482334,low contrast,low contrast
+939708759,36,6.61309856,1.03125,796.547664,5.50367855,2,2,108.685794,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+370237365,27,0.882802476,0.75,138.217165,5.50201654,25,18,-9.39651614,1.59518085,"low contrast, inconsistent events, variable depth","low contrast, inconsistent events, variable depth"
+376849226,14,2.19662431,0.75,278.359602,5.50029018,12,12,-45.414882,0.605275845,low contrast,low contrast
+26499708,18,1.06632449,4.03125,127.347239,5.4909273,20,18,45.6353967,2.27168976,"low contrast, depth or duration","low contrast, depth or duration"
+442955091,6,8.69731714,0.75,1013.6736,5.4896583,2,2,-23.8582044,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+182517142,27,5.60560612,0.75,294.205902,5.48680739,5,5,164.918564,1.23746849,"low contrast, half-cycle dip","low contrast, half-cycle dip"
+259462041,18,3.59498151,1.03125,506.63128,5.48453212,6,6,-235.351851,1.41074672,low contrast,low contrast
+360434266,36,0.936424382,2.53125,155.294703,5.48060616,24,22,-32.2708734,0.209888465,"low contrast, depth or duration","low contrast, depth or duration"
+42486902,41,3.90716345,1.03125,563.588722,5.47377657,7,7,-142.006056,1.82983381,low contrast,low contrast
+219012939,14,0.741837361,1.03125,121.656896,5.47335797,30,24,-18.5078673,1.58230895,low contrast,low contrast
+95362836,45,4.92235399,0.75,310.680364,5.46461455,5,5,141.596694,0.696293464,"low contrast, half-cycle dip","low contrast, half-cycle dip"
+25489102,10,0.986174371,0.75,169.383234,5.46210239,21,18,56.4876963,0.301793153,low contrast,low contrast
+286359419,18,7.65223873,0.75,915.646617,5.45509459,3,3,-323.553091,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+378615159,10,1.55153687,1.5,234.754645,5.45490153,14,12,15.2716754,0.0379969812,low contrast,low contrast
+300443029,6,1.95861104,0.75,414.504348,5.45352677,11,11,41.4611597,0.746479788,low contrast,low contrast
+415018000,41,1.68409609,1.03125,192.421196,5.44707119,14,13,-91.3744303,0.671469284,low contrast,low contrast
+326330922,31,6.9576808,0.75,741.516121,5.44590572,2,2,-42.8507956,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+237236759,14,6.38855929,0.75,399.736304,5.44085103,4,4,43.4382372,1.27347546,"low contrast, few windows, variable depth","low contrast, few windows, variable depth"
+137734799,41,7.56138042,1.03125,191.330583,5.43228296,2,2,-105.986013,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+382302748,6,3.09386515,1.5,333.951024,5.42312366,7,7,-86.7837981,0.94646731,low contrast,low contrast
+229481553,18,7.1009066,0.75,454.214312,5.42242237,3,3,0.125655465,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+124402259,10,5.34502867,2.53125,344.45388,5.41241673,4,4,-78.6403377,1.57634755,"low contrast, few windows, variable depth","low contrast, few windows, variable depth"
+317718646,6,1.49683498,1.03125,286.666763,5.40253534,14,12,-67.3479203,0.480123974,low contrast,low contrast
+238784349,36,2.39073057,1.5,220.662038,5.39448967,9,9,-21.431038,1.2345656,low contrast,low contrast
+388844000,45,1.3902572,3,98.624394,5.38573375,15,13,-1.41533201,1.18005413,low contrast,low contrast
+194736708,18,2.92137006,0.75,416.070056,5.3836538,6,6,-153.462433,1.47577646,low contrast,low contrast
+356109662,18,5.21703483,0.75,498.897206,5.38269472,4,3,41.063389,0.805022564,"low contrast, few windows, inconsistent events, variable depth","low contrast, few windows, inconsistent events, variable depth"
+138560921,14,0.873580303,2.53125,148.639516,5.38113521,24,22,67.7646091,0.689116282,"low contrast, half-cycle dip, depth or duration","low contrast, half-cycle dip, depth or duration"
+233120839,18,3.97660305,0.75,567.973015,5.37048905,4,4,-14.9843621,1.68097321,"low contrast, few windows","low contrast, few windows"
+441416231,27,4.36904167,0.75,576.370576,5.36941342,6,6,-305.236527,0.920769597,low contrast,low contrast
+310134368,36,2.26700037,2.53125,224.780353,5.36800518,10,9,-15.50537,0.378918362,low contrast,low contrast
+389523388,27,1.83774352,0.75,294.469451,5.36765111,14,13,-9.91569794,0.198013223,low contrast,low contrast
+334939395,10,9.33474782,1.03125,423.390152,5.36764396,2,2,96.6586583,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+156494635,14,0.773946784,1.96875,101.597724,5.36689557,34,25,-1.14013893,0.779365134,"low contrast, inconsistent events","low contrast, inconsistent events"
+406476297,31,1.51991867,1.5,128.900505,5.36590559,16,14,-32.785231,0.00349222259,low contrast,low contrast
+389351637,27,1.08590578,4.03125,95.3073634,5.36369378,21,17,-27.9725323,1.09644115,"low contrast, depth or duration","low contrast, depth or duration"
+237285061,14,1.11321082,1.03125,170.992281,5.36291048,23,20,52.0575312,0.0398906403,low contrast,low contrast
+63860909,22,4.91358954,0.75,489.592918,5.35927031,4,4,-136.993725,1.39242516,"low contrast, few windows","low contrast, few windows"
+294669253,6,0.919267814,0.75,277.177234,5.35794765,21,17,58.0980213,0.598500774,low contrast,low contrast
+389201890,27,1.06522687,1.5,191.782837,5.35688225,21,17,40.029359,0.288756743,low contrast,low contrast
+198508404,41,7.79636474,1.96875,465.707987,5.35512785,3,3,103.154248,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+149253409,31,1.43932327,0.75,266.55695,5.35200531,15,12,32.0188108,2.0204613,low contrast,low contrast
+219344452,31,8.73401926,1.96875,200.821687,5.34948245,3,2,33.9790917,,"low contrast, few windows, inconsistent events, variable depth, odd/even unresolved","low contrast, few windows, inconsistent events, variable depth, odd/even unresolved"
+172825252,45,3.49040053,0.75,670.806065,5.34902481,6,5,65.2512974,0.574115142,"low contrast, variable depth","low contrast, variable depth"
+257048618,14,0.95258657,1.5,158.053032,5.34754255,24,21,26.3979081,0.950412432,low contrast,low contrast
+427581474,22,1.110374,0.75,269.149575,5.3458539,19,13,-27.3442978,0.953814241,"low contrast, inconsistent events, variable depth","low contrast, inconsistent events, variable depth"
+302756363,14,4.31214961,0.75,409.508751,5.34380709,6,6,-16.5461334,0.560962803,low contrast,low contrast
+43110864,45,1.03435027,1.03125,198.124395,5.34014072,22,17,-41.2038867,0.978304697,"low contrast, inconsistent events","low contrast, inconsistent events"
+413440224,36,8.86495262,1.03125,406.151738,5.3343839,3,3,-62.227993,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+150146216,31,9.84540037,0.75,431.398116,5.33404728,2,2,113.949594,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+258511861,18,1.02780121,1.5,205.563763,5.32560322,20,17,-50.7001901,0.467389612,low contrast,low contrast
+238696187,18,2.33806658,1.03125,253.903831,5.3252295,8,7,-172.599618,2.27331657,low contrast,low contrast
+192992113,36,8.24680541,0.75,597.608588,5.3246124,3,3,-234.780739,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+24433953,6,8.651871,0.75,427.364228,5.32423046,3,3,106.530641,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+446667023,45,1.12516313,0.75,349.529908,5.32356966,18,14,-39.3722975,0.845179535,"low contrast, inconsistent events","low contrast, inconsistent events"
+62894403,45,6.98114918,0.75,702.872437,5.321659,3,3,15.1206786,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+154092668,41,5.82243733,1.03125,526.080807,5.31596514,4,4,69.5867549,0.808250842,"low contrast, few windows","low contrast, few windows"
+219854987,14,0.846774814,1.96875,71.3842119,5.31284191,30,23,16.3622959,0.705840921,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+77531055,36,3.58253611,1.03125,549.24494,5.3125598,6,6,45.5068382,3.19181995,"low contrast, odd/even unresolved","low contrast, odd/even unresolved"
+30948275,6,2.98994975,1.5,187.284988,5.30951273,7,6,159.688056,0.307299313,"low contrast, half-cycle dip","low contrast, half-cycle dip"
+267092275,27,0.882050025,1.03125,234.068927,5.30762884,27,23,77.2981137,1.18020667,low contrast,low contrast
+230127637,14,6.29624481,1.03125,582.721658,5.30580968,4,4,-317.34041,0.229635457,"low contrast, few windows","low contrast, few windows"
+263545365,41,7.75256009,0.75,657.433429,5.30419356,3,3,147.394855,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+55455221,36,1.08391535,1.5,183.856588,5.3023879,19,16,15.6513355,0.345950959,low contrast,low contrast
+314590919,22,6.8824865,1.5,424.391238,5.30185015,3,3,122.049084,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+350030829,27,2.869725,1.96875,293.342985,5.30042983,6,6,-68.623615,1.46423585,low contrast,low contrast
+38850315,27,1.08490965,1.03125,191.567884,5.30014869,21,19,66.4980418,1.98570688,low contrast,low contrast
+301619630,31,8.40589995,3,544.583526,5.29662871,2,2,-82.006576,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+148656817,22,0.885635639,0.75,327.686069,5.29419314,25,20,-64.2743028,2.15168711,low contrast,low contrast
+167337533,10,6.50910935,0.75,562.137997,5.28800362,4,4,237.178933,0.696406762,"low contrast, few windows, half-cycle dip","low contrast, few windows, half-cycle dip"
+180653161,22,3.16725012,1.03125,392.982208,5.28264903,7,7,-49.5661134,1.24024796,low contrast,low contrast
+243297900,14,7.84809998,0.75,871.902777,5.28203506,2,2,49.8239215,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+159454467,14,6.97526726,1.5,250.559119,5.27841361,4,4,-112.046508,0.328188874,"low contrast, few windows","low contrast, few windows"
+393545461,45,1.75812809,1.5,188.000344,5.27427999,12,11,-2.71986779,0.566821512,low contrast,low contrast
+135252966,10,3.92755301,0.75,276.796421,5.27314957,6,6,-34.7016885,0.535762771,low contrast,low contrast
+32091784,6,3.34108652,1.03125,327.112775,5.27055139,5,5,-21.9793701,0.159363204,low contrast,low contrast
+389871406,22,5.63997568,1.03125,557.080152,5.26694616,4,4,49.5948806,0.0228922804,"low contrast, few windows","low contrast, few windows"
+179206253,36,2.17584088,1.03125,360.877014,5.26489829,10,9,24.1596738,3.16632051,"low contrast, odd/even unresolved","low contrast, odd/even unresolved"
+139826985,27,3.8742515,0.75,610.475712,5.25623904,5,5,-206.720254,1.6091349,low contrast,low contrast
+22008309,22,2.09278684,1.5,254.324821,5.25438028,11,11,11.7404974,0.356756314,low contrast,low contrast
+233051536,14,6.9576808,0.75,315.513834,5.25199759,4,4,-239.079112,0.75012752,"low contrast, few windows","low contrast, few windows"
+280034976,18,2.45525137,1.96875,176.367857,5.25193442,9,8,-28.4653101,0.204670788,low contrast,low contrast
+20093484,6,3.79957165,3,173.797716,5.25136993,6,6,-4.21764766,1.35990607,low contrast,low contrast
+264251239,18,3.2015452,1.03125,503.024072,5.24502136,6,6,255.460525,0.206395531,low contrast,low contrast
+126681797,41,1.66078508,0.75,297.373994,5.24203615,16,14,-51.2503389,0.177478617,low contrast,low contrast
+304941236,27,5.79797128,1.5,358.533157,5.24088498,3,2,-70.4950335,,"low contrast, few windows, inconsistent events, variable depth, odd/even unresolved","low contrast, few windows, inconsistent events, variable depth, odd/even unresolved"
+228971918,10,6.29146,1.5,375.634165,5.23960014,2,2,63.9523817,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+135179277,10,0.731998566,1.03125,192.513077,5.23816767,28,21,-36.6962936,1.00541733,"low contrast, inconsistent events","low contrast, inconsistent events"
+219424034,27,0.932206673,0.75,183.274745,5.2350165,25,17,-58.5338054,0.407980387,"low contrast, inconsistent events","low contrast, inconsistent events"
+149346752,36,1.64559965,1.5,279.046414,5.2333708,12,12,64.0698016,0.151075903,low contrast,low contrast
+149987940,10,2.21070192,1.03125,372.361247,5.23119601,9,9,135.071305,2.33767175,low contrast,low contrast
+278867070,36,2.51339238,1.03125,336.630764,5.223654,9,8,-81.5758976,0.980378165,"low contrast, variable depth","low contrast, variable depth"
+76213327,45,1.52523906,1.5,222.500957,5.21868922,15,13,-25.2260162,1.90738725,low contrast,low contrast
+259167310,14,1.55095554,1.03125,172.61033,5.21787447,16,15,-47.925325,0.278727195,low contrast,low contrast
+22326444,10,8.5890385,0.75,206.210011,5.21448212,2,1,-30.4839968,,"low contrast, few windows, inconsistent events, variable depth, odd/even unresolved","low contrast, few windows, inconsistent events, variable depth, odd/even unresolved"
+429302014,10,5.70999488,0.75,585.784792,5.21274943,4,4,29.0452838,0.376826316,"low contrast, few windows","low contrast, few windows"
+14823999,45,3.20526377,0.75,303.972803,5.19795049,7,7,22.8979705,0.0340410966,low contrast,low contrast
+301604675,45,7.60304544,0.75,781.401836,5.19479442,3,3,-28.7077092,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+157264500,22,2.29655724,1.03125,289.810729,5.19431476,11,10,-4.38237903,0.719107014,low contrast,low contrast
+148895202,14,0.905790409,4.03125,133.652021,5.1926047,22,17,5.3164336,0.810759432,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+204642227,10,0.771566493,3,88.4976109,5.19170925,26,21,-44.2349871,0.00135192181,"low contrast, depth or duration","low contrast, depth or duration"
+181228918,10,0.968069657,1.03125,161.073166,5.1903039,22,21,2.77574503,0.966350847,low contrast,low contrast
+224634596,41,6.32027845,1.03125,603.296974,5.18900011,4,4,-175.726888,0.0322607322,"low contrast, few windows","low contrast, few windows"
+428700204,10,2.2682426,0.75,394.524372,5.18323029,10,9,59.0816045,0.480640529,low contrast,low contrast
+95340179,45,2.69240184,1.5,256.787881,5.18089799,8,7,-9.84391585,0.490012052,low contrast,low contrast
+302895615,45,8.03860972,1.03125,409.096831,5.18013492,4,4,49.8340896,0.780451396,"low contrast, few windows","low contrast, few windows"
+367152179,45,0.866448947,1.03125,142.121565,5.17110103,26,19,72.2543622,0.642499146,"low contrast, inconsistent events","low contrast, inconsistent events"
+41259946,27,4.0171239,1.03125,488.397175,5.16480595,5,5,0.758329692,1.13223069,low contrast,low contrast
+286947401,22,5.73769637,1.03125,626.98399,5.16472282,4,4,234.508672,0.903651821,"low contrast, few windows, half-cycle dip","low contrast, few windows, half-cycle dip"
+349052441,10,1.3013158,1.5,269.959969,5.16404973,15,14,-2.58254626,2.86712024,low contrast,low contrast
+140580634,6,6.59203575,1.5,317.568161,5.16387788,4,4,-25.5250958,2.12376457,"low contrast, few windows","low contrast, few windows"
+366125129,22,7.32715386,1.03125,676.21569,5.15336427,3,3,-83.1216947,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+394461892,27,8.14939086,1.5,358.177353,5.14478936,3,3,75.0243569,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+138979892,6,0.978250374,1.5,93.5085736,5.14394689,21,17,-7.64826909,1.01342776,low contrast,low contrast
+91034474,27,8.57125363,0.75,519.725661,5.1430741,3,3,-146.687589,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+441732717,18,1.08761769,2.53125,136.734812,5.13705155,16,14,12.0538769,2.59330872,low contrast,low contrast
+198457222,14,0.939506165,4.96875,69.2382723,5.13306394,27,22,-24.4183573,0.90633702,"low contrast, depth or duration","low contrast, depth or duration"
+258773112,14,6.82574159,2.53125,366.110962,5.13169081,4,4,-158.452738,4.79034062,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+152482789,36,6.80330476,1.03125,375.316449,5.12894371,4,4,110.852486,0.559419822,"low contrast, few windows, variable depth","low contrast, few windows, variable depth"
+382159947,10,8.14939086,1.96875,307.510263,5.12618294,3,3,-82.3423829,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+14173659,6,2.09225794,0.75,279.306993,5.12504694,9,8,-7.04937534,1.09623332,low contrast,low contrast
+143070548,45,1.98872266,0.75,443.97094,5.12313117,11,11,-249.221082,0.562874434,low contrast,low contrast
+408436718,36,4.69086234,1.03125,202.173386,5.12295123,5,5,-94.6365726,0.454758805,low contrast,low contrast
+403835069,10,4.14379746,1.5,171.174556,5.11722348,5,5,3.74638512,0.768232542,low contrast,low contrast
+269633686,27,3.00405389,0.75,428.998782,5.11601591,8,8,-204.390712,1.02265522,low contrast,low contrast
+413444036,36,1.14318592,1.5,186.898389,5.11572953,18,16,8.54330934,0.736606106,low contrast,low contrast
+82332201,22,1.17182672,1.5,111.769699,5.1086269,20,17,23.6629286,0.00547869833,low contrast,low contrast
+348992696,31,3.20774762,1.96875,167.16773,5.10837512,7,7,-6.80868644,0.312367626,low contrast,low contrast
+4751340,22,1.0631749,1.03125,121.290167,5.10656979,23,20,-76.3373006,0.0682010119,low contrast,low contrast
+188119281,36,4.59199132,1.03125,492.864156,5.10203521,5,5,4.79634913,1.18410703,low contrast,low contrast
+387534627,31,8.48342277,0.75,704.301614,5.10202864,2,2,-94.6982759,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+229974816,41,0.797122231,1.5,91.7345637,5.09957222,32,25,15.4180368,0.593486866,"low contrast, inconsistent events","low contrast, inconsistent events"
+233632072,22,1.47865549,0.75,184.865465,5.09891142,16,15,50.8130071,1.51670892,low contrast,low contrast
+148916898,14,5.12340544,3,202.517494,5.09572551,5,5,-9.17933383,1.15710561,low contrast,low contrast
+358085562,45,6.56589517,2.53125,510.888885,5.09466358,4,4,-118.069685,1.13627169,"low contrast, few windows","low contrast, few windows"
+148763998,22,2.30872568,0.75,296.770147,5.09144262,11,10,54.9745143,2.50581994,low contrast,low contrast
+79590839,31,4.91942904,1.5,409.812291,5.08122097,4,4,110.791991,4.91727602,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+231746897,27,3.88698449,1.03125,331.239985,5.08005982,6,6,109.860606,0.430347163,low contrast,low contrast
+260297640,31,3.99965714,0.75,436.114961,5.07723478,6,6,31.7327717,0.971972326,low contrast,low contrast
+219107930,41,7.8110765,1.96875,399.834931,5.0772237,4,4,-191.706344,0.256496253,"low contrast, few windows","low contrast, few windows"
+297962768,14,1.59211645,1.96875,204.766321,5.07549531,16,13,-1.99229222,0.182921327,low contrast,low contrast
+40556652,36,0.89511548,1.96875,121.262617,5.07070805,24,23,15.9629153,0.367742861,low contrast,low contrast
+144146577,36,0.808487581,2.53125,81.2935309,5.06912735,26,20,-24.2963156,0.973137555,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+238810600,27,1.71089472,1.5,294.945155,5.0653395,13,11,-25.5627851,0.00251816987,low contrast,low contrast
+141287267,31,3.06069472,0.75,430.624501,5.05754359,7,7,322.121924,0.304601273,"low contrast, half-cycle dip","low contrast, half-cycle dip"
+391922626,6,2.00218961,1.03125,305.624964,5.05578608,10,8,122.240453,1.6285679,"low contrast, half-cycle dip","low contrast, half-cycle dip"
+230072559,14,3.42116606,1.03125,443.766851,5.05074254,7,7,50.6923908,0.0725462298,low contrast,low contrast
+230081946,22,6.14209472,1.03125,455.089632,5.05023783,3,3,-80.7237959,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+140664260,36,5.98664158,0.75,479.906025,5.04796902,3,3,-9.6526556,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+359630395,18,3.84903415,1.5,335.249777,5.047098,6,6,-119.23782,1.45544248,low contrast,low contrast
+350765777,27,0.799045624,1.5,161.553565,5.04655135,30,18,-18.4943469,0.245479137,"low contrast, inconsistent events","low contrast, inconsistent events"
+382044802,6,9.11882795,1.5,342.686306,5.04643595,2,2,-69.321883,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+176959341,31,0.861042023,0.75,186.361274,5.03027189,27,21,-44.1232419,0.0894263444,"low contrast, inconsistent events","low contrast, inconsistent events"
+312670636,18,5.66700034,1.03125,542.243661,5.02453478,4,4,146.062437,0.385513362,"low contrast, few windows","low contrast, few windows"
+446831552,10,3.12540086,1.03125,602.735492,5.01254747,7,7,-140.7824,0.874333614,low contrast,low contrast
+389803953,22,6.42824343,1.5,415.669617,5.00290713,4,4,-78.7057818,0.314802742,"low contrast, few windows","low contrast, few windows"
+237941249,6,1.23936584,0.75,302.153605,5.00243149,17,14,-72.4980759,0.382614093,low contrast,low contrast
+413369785,36,1.67084053,1.03125,296.076608,5.00067105,12,11,-73.8722676,0.279346888,low contrast,low contrast
+120361047,41,0.791331562,0.75,323.76803,4.99637014,33,26,-190.152969,2.93182799,"low contrast, inconsistent events","low contrast, inconsistent events"
+100994580,31,8.09362123,1.03125,494.265319,4.99586952,3,3,174.281862,,"low contrast, few windows, odd/even unresolved, half-cycle dip","low contrast, few windows, odd/even unresolved, half-cycle dip"
+443611009,45,6.34449627,0.75,602.279581,4.99442801,2,2,-41.0586115,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+392024925,31,3.85620555,3,258.261116,4.98906897,7,6,-64.4368182,0.748474735,low contrast,low contrast
+259037821,41,8.66999234,1.5,404.903487,4.98120012,3,3,21.8501999,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+82203010,45,8.67908151,0.75,951.00989,4.98003964,3,3,-66.3177095,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+154124405,41,0.852793374,1.96875,149.741689,4.97544453,29,24,-39.517843,0.239511847,low contrast,low contrast
+97524002,31,5.2768906,0.75,458.624651,4.97472937,4,4,38.6172545,0.0967718562,"low contrast, few windows","low contrast, few windows"
+374861473,10,2.23336427,2.53125,170.788301,4.97290721,8,6,6.29944804,0.974897047,"low contrast, inconsistent events, variable depth","low contrast, inconsistent events, variable depth"
+137772065,41,1.9448079,0.75,303.12553,4.97167217,13,12,17.9831247,0.695888129,low contrast,low contrast
+91895608,45,2.4508902,0.75,328.780359,4.96990817,9,9,62.8688856,0.583485419,low contrast,low contrast
+356348860,41,1.45424016,0.75,324.515369,4.96350037,17,14,-10.6521616,0.05151903,low contrast,low contrast
+258801626,14,3.90900829,1.03125,329.069587,4.9626887,7,7,-32.6560856,0.160368256,low contrast,low contrast
+265491669,27,0.748138957,1.5,159.99386,4.9429271,31,27,1.32169,1.34515693,low contrast,low contrast
+279159241,6,7.54071869,1.03125,606.463787,4.94262452,3,3,173.187634,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+332353872,10,2.88472418,1.03125,203.976689,4.94121818,8,7,-76.8436367,0.416497414,low contrast,low contrast
+18847061,22,4.65918306,0.75,324.458554,4.94078869,6,6,103.729048,1.7164438,low contrast,low contrast
+406234738,27,9.41971714,0.75,580.290047,4.93881441,1,1,20.7216395,,"low contrast, few windows, inconsistent events, odd/even unresolved","low contrast, few windows, inconsistent events, odd/even unresolved"
+300867750,27,5.51964671,0.75,663.853825,4.93589776,3,3,-83.2549133,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+282927621,22,8.66092219,0.75,464.578714,4.93312736,3,3,-175.359519,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+47879575,41,6.32994335,1.5,329.311731,4.93010862,4,4,13.2065779,1.37679692,"low contrast, few windows","low contrast, few windows"
+233186171,22,1.50417789,0.75,152.887811,4.92998203,16,11,-59.3281357,1.06195749,"low contrast, inconsistent events, variable depth","low contrast, inconsistent events, variable depth"
+365783274,6,4.50454298,0.75,678.650021,4.92678164,3,3,76.9142554,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+156929941,31,5.56416353,2.53125,244.525186,4.92645651,4,4,-9.90380468,1.68200976,"low contrast, few windows","low contrast, few windows"
+424943607,27,1.15321822,4.96875,85.3037622,4.92453686,20,16,21.5677708,0.686803451,"low contrast, depth or duration","low contrast, depth or duration"
+177176102,6,0.875520385,3,153.776681,4.92235537,23,19,-52.8628762,0.750766857,"low contrast, depth or duration","low contrast, depth or duration"
+167524340,6,1.02297519,1.03125,150.043938,4.91708919,20,15,5.65799043,0.337139611,"low contrast, inconsistent events","low contrast, inconsistent events"
+264302054,18,4.0229801,1.5,343.748599,4.90905904,4,4,41.86006,0.762677818,"low contrast, few windows","low contrast, few windows"
+402448457,14,5.15852171,0.75,248.040569,4.9065801,6,6,38.3458459,0.637356564,low contrast,low contrast
+273376711,14,0.707416977,2.53125,104.74593,4.90493283,35,24,7.3850415,0.345985837,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+321125570,31,0.701839625,1.03125,167.864968,4.89706026,33,25,13.7528199,0.280386148,"low contrast, inconsistent events","low contrast, inconsistent events"
+229672401,41,2.12174991,0.75,266.278189,4.89016008,12,11,25.2775586,0.363182657,low contrast,low contrast
+124774069,6,2.47285236,0.75,448.690392,4.88929425,8,7,125.396912,1.24527828,low contrast,low contrast
+36844307,31,1.18389207,2.53125,76.8927153,4.88726205,20,16,-26.0344024,0.0503135583,low contrast,low contrast
+298161386,41,0.706210077,4.03125,47.7984181,4.88395239,35,27,-6.02634555,1.36555444,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+219396141,31,5.99531233,1.5,329.862934,4.88171403,3,3,109.355588,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+401368496,10,2.71091613,1.5,147.882036,4.88025202,7,7,-82.0648426,0.651667169,low contrast,low contrast
+100723837,6,4.61760367,1.03125,689.811325,4.87086827,4,4,150.117354,1.91199015,"low contrast, few windows","low contrast, few windows"
+167339970,36,1.60166505,1.5,218.929188,4.87076666,14,11,-27.4475728,0.0885909956,"low contrast, inconsistent events","low contrast, inconsistent events"
+141824122,36,7.49294431,0.75,710.138463,4.86794971,4,4,312.665478,2.17353618,"low contrast, few windows, half-cycle dip","low contrast, few windows, half-cycle dip"
+240171830,22,4.88171852,1.03125,454.061757,4.8573932,5,5,3.75432458,0.0904563823,low contrast,low contrast
+257636619,31,5.72975427,1.5,210.870557,4.85634345,4,4,19.1878157,0.121164056,"low contrast, few windows","low contrast, few windows"
+170099626,6,3.40148707,1.03125,391.193517,4.85093827,6,5,-145.544638,0.621451867,low contrast,low contrast
+374348972,45,4.76922886,3,441.428618,4.85093325,4,4,27.7238899,2.38501833,"low contrast, few windows","low contrast, few windows"
+141708147,31,6.87106217,1.5,479.663659,4.84408237,4,4,-27.804892,1.12108761,"low contrast, few windows","low contrast, few windows"
+341113696,36,6.31064301,0.75,556.256451,4.83760317,3,3,105.424113,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+408119974,31,8.8083607,0.75,1162.17578,4.83751406,2,2,-114.795585,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+411089386,45,2.19545926,0.75,256.778319,4.83250511,10,9,-13.2917615,0.145489721,low contrast,low contrast
+97413337,45,0.760579436,0.75,1320.66144,4.83087954,28,27,114.580686,0.571701078,low contrast,low contrast
+37736842,6,4.54410246,0.75,464.725477,4.82837599,3,3,-230.652568,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+219410480,31,4.27209624,1.5,339.109786,4.82817958,5,5,-35.2023457,0.555308976,low contrast,low contrast
+394557592,27,3.81709022,0.75,509.371852,4.82625458,6,6,-206.017624,1.87850537,low contrast,low contrast
+71096881,36,1.60726215,0.75,289.87457,4.82113652,14,12,-4.92558488,1.1580838,low contrast,low contrast
+383381475,27,1.36459183,0.75,341.876649,4.80763182,16,15,-43.519316,0.26339652,low contrast,low contrast
+198204764,18,8.4401789,0.75,703.251526,4.80164771,2,2,-9.2007945,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+156950487,6,2.58157859,0.75,306.833188,4.80135657,9,9,14.6890179,1.8930938,low contrast,low contrast
+255625823,45,2.55449533,0.75,324.00348,4.80034811,7,6,85.8857571,0.257286436,"low contrast, variable depth","low contrast, variable depth"
+316973684,6,1.42323974,1.5,175.47784,4.7934622,14,12,2.15099788,0.683882919,low contrast,low contrast
+261336108,31,0.827147072,1.96875,113.132921,4.7916778,27,19,-36.5551096,1.60397784,"low contrast, inconsistent events","low contrast, inconsistent events"
+284194284,6,2.66381347,1.03125,276.403894,4.78932966,7,6,90.1279582,4.8136592,"low contrast, odd/even unresolved","low contrast, odd/even unresolved"
+353991318,22,1.47391696,4.03125,144.921155,4.76444484,15,12,-16.3191186,1.29081394,"low contrast, depth or duration","low contrast, depth or duration"
+382145139,36,0.914899483,1.03125,233.183091,4.76247376,22,19,-24.1107922,1.35590836,low contrast,low contrast
+177161030,27,1.33123889,0.75,249.080076,4.75919276,14,12,-23.0004099,2.23914577,low contrast,low contrast
+370114946,31,5.74566051,1.03125,424.355007,4.7545218,4,4,-87.5694355,0.162494554,"low contrast, few windows","low contrast, few windows"
+259169579,14,0.894825232,2.53125,113.974817,4.74490102,28,20,25.9289542,2.2858889,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+362872374,10,9.84540037,1.03125,425.574078,4.74334146,2,2,-111.394437,,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+292725393,18,0.97422128,4.96875,56.4948989,4.73644094,20,14,36.5457009,0.239705695,"low contrast, inconsistent events, variable depth, depth or duration","low contrast, inconsistent events, variable depth, depth or duration"
+99937262,14,5.42559564,1.03125,698.381413,4.72583169,3,3,-226.249472,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+91289064,45,5.63613604,1.5,431.813266,4.7253127,4,4,128.198142,4.16347,"low contrast, few windows, variable depth, odd/even unresolved","low contrast, few windows, variable depth, odd/even unresolved"
+389786706,22,1.03048781,0.75,130.720963,4.72276536,23,19,27.3805495,0.600147274,low contrast,low contrast
+7422948,6,0.768843624,1.03125,98.581594,4.68977359,28,21,25.5751444,0.0487524459,"low contrast, inconsistent events","low contrast, inconsistent events"
+350518799,6,4.36673718,0.75,325.957896,4.67671631,5,4,-68.7099186,0.775379708,"low contrast, variable depth","low contrast, variable depth"
+233611169,41,1.04690706,4.03125,128.687314,4.67389415,23,19,32.55812,0.363980943,"low contrast, depth or duration","low contrast, depth or duration"
+300662553,27,0.801987025,2.53125,131.165343,4.65690633,22,17,91.6340772,0.526906968,"low contrast, inconsistent events, half-cycle dip, depth or duration","low contrast, inconsistent events, half-cycle dip, depth or duration"
+44762449,36,2.1039558,0.75,431.357315,4.64682513,11,10,82.3667096,0.668443327,low contrast,low contrast
+91193415,27,6.3836332,1.03125,569.108891,4.64319429,4,4,75.5385725,0.591952463,"low contrast, few windows","low contrast, few windows"
+298074600,14,6.76992473,1.5,411.20516,4.64158132,4,4,66.1109191,0.530724467,"low contrast, few windows","low contrast, few windows"
+406926021,22,1.83529911,1.5,156.436223,4.62572656,12,12,9.97680636,0.794098045,low contrast,low contrast
+141148796,22,1.58632014,1.03125,262.513468,4.62337519,13,12,-0.429655412,1.53820842,low contrast,low contrast
+38461400,27,1.20263792,0.75,229.123831,4.62033661,18,13,6.27123385,0.69556299,"low contrast, inconsistent events","low contrast, inconsistent events"
+55451697,10,1.50417789,1.03125,297.88791,4.60929849,14,12,10.2679646,0.0654657572,low contrast,low contrast
+38737020,27,1.11832358,3,93.7471238,4.60820621,21,17,11.4394662,1.7443713,"low contrast, depth or duration","low contrast, depth or duration"
+287874790,36,6.83137394,0.75,674.815215,4.60685073,4,4,172.114577,0.0585237788,"low contrast, few windows","low contrast, few windows"
+257643526,31,0.857297153,0.75,215.497893,4.60001357,27,22,31.3485314,0.624214864,low contrast,low contrast
+141912469,10,0.777654442,0.75,109.701596,4.57690639,28,20,-1.11336213,0.90562708,"low contrast, inconsistent events","low contrast, inconsistent events"
+229257826,10,1.03954547,3,168.548909,4.5402769,19,16,27.2361836,0.284605539,"low contrast, depth or duration","low contrast, depth or duration"
+219738659,22,2.68193535,1.5,219.782658,4.53768027,9,8,69.4892927,0.842338982,low contrast,low contrast
+367165666,41,1.7709148,1.03125,775.678086,4.51305037,14,14,-73.4701078,1.01942737,low contrast,low contrast
+220414907,27,1.00680242,0.75,238.287719,4.49161059,22,17,-82.5977842,1.06925312,"low contrast, inconsistent events","low contrast, inconsistent events"
+231947685,6,5.90550336,0.75,823.148145,4.4691261,3,3,283.229315,,"low contrast, few windows, odd/even unresolved","low contrast, few windows, odd/even unresolved"
+359981627,18,0.964011554,4.03125,107.141183,4.42910835,21,18,36.0476364,0.942844208,"low contrast, depth or duration","low contrast, depth or duration"
+260540380,36,0.803231999,1.03125,299.225875,4.40706396,27,24,-259.555125,0.264037804,low contrast,low contrast
+405834166,41,0.904701586,1.5,526.096087,4.38255237,28,26,-387.339836,0.385275857,low contrast,low contrast
+47677201,22,2.13543198,1.03125,332.488333,4.35719825,10,9,-30.7696531,2.18444796,low contrast,low contrast
+154011900,14,0.889441599,4.03125,104.711318,4.30022148,29,22,-45.434642,0.508146929,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+114237359,45,0.798737258,0.75,399.814953,4.21276233,27,27,26.1094503,0.142584675,low contrast,low contrast
+38602274,6,0.746317991,4.96875,105.015695,4.21148168,26,19,-10.7134827,0.0548053139,"low contrast, inconsistent events, depth or duration","low contrast, inconsistent events, depth or duration"
+281665313,41,1.03010315,4.03125,392.838094,4.09270516,24,23,158.951672,0.925791049,"low contrast, half-cycle dip, depth or duration","low contrast, half-cycle dip, depth or duration"
+188892141,41,1.41690652,0.75,678.762685,3.81173424,17,16,-377.394865,0.62615439,low contrast,low contrast
+303827626,41,2.7225055,1.03125,710.289884,2.65963314,8,8,-361.558772,0.185989938,low contrast,low contrast

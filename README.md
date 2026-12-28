@@ -8,4 +8,8 @@ Streamlit Community Cloud edition. Use Python 3.12 and run `streamlit run app.py
 
 **Phase 14** displays saved searches with exact event plot excerpts for all 50 stars. Phase 13 and the original study use frozen results. Public trial tables include selected numeric measurements and classification columns. A missing fit is marked separately. The desktop archive includes the full research files.
 
+**500-star validation** compares Local GLS, Unsplit GLS and Median BLS under four conditions. Ten new TESS sectors each contribute 50 distinct stars. The interface includes matched results, uncertainty intervals and downloads.
+
+**Planet hunter** separates 5,948 TCE records from the direct 500-star search. Its live mode scans one included or downloaded observation. A review flag requires independent checks. MAST TCE tables come from https://archive.stsci.edu/tess/bulk_downloads/bulk_downloads_tce.html and catalog comparisons use the NASA Exoplanet Archive. No new planet is claimed.
+
 **Scientific reports** generates a PDF and ZIP for download. Downloads and generated work are session-specific and temporary. The public app allows ten extra observations up to 24 MiB each and six trial pairs per interactive experiment. No credentials are needed by viewers.

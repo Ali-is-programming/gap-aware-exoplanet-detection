@@ -59,6 +59,9 @@ def lesson(graph):
 4. Open **Sector comparison**. Search each sector and compare periods. Test whether a second dip appears halfway around the orbit. Check nearby stars and the catalog before drawing conclusions.
 5. Open **Scientific reports** and build a report. Download the PDF and ZIP to keep your work. Session data expire after you leave.""")
     st.subheader("Where do I go next?")
+    left,right=st.columns(2)
+    left.button("Explore the planet hunter",on_click=go,args=("Planet hunter",),width="stretch")
+    right.button("See the 500-star test",on_click=go,args=("500-star validation",),width="stretch")
     st.button("Phase 14 · Compare 50 stars",on_click=go,args=("Phase 14 · 50 stars",),type="primary")
     st.button("Phase 13 · Move a gap across a transit",on_click=go,args=("Phase 13 · Local model",))
     for label,body,page in [
