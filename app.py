@@ -310,6 +310,9 @@ elif page==pages[3]:
 
 elif page==pages[4]:
     st.write("Search for repeated dips in the same processed observations. All peaks are automatic transit-like signals.")
+    from src.adaptive_view import panel,demo
+    st.caption("Run a search to see the Adaptive depth check for each signal, or try the example below.")
+    demo()
     if s.pop("guided",False):
         with st.spinner("Measuring the interval between dips…"):
             fits,spectra,errors=detect(bx,.7,3.,["BLS"])
@@ -350,6 +353,7 @@ elif page==pages[4]:
         b.metric("Depth",f"{f['depth_ppm']:,.0f} ppm")
         c.metric("Duration",f"{f['duration_h']:.2f} h")
         d.metric("Sampled events",f["sampled_events"])
+        panel(bx,f,download)
         st.subheader("Folded on the candidate period")
         graph(plots.folded(bx,f))
         st.caption("Midpoints are aligned at zero. Gold marks the fitted window and medians. The pink line indicates the depth relative to unit flux.")
