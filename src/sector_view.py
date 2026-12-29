@@ -9,6 +9,7 @@ from .sectors import stack,combine,group_for,analyze,refine,joint_seed,signature
 def render(meta,col,strict,minutes,refs,download,graph):
     files=group_for(meta)
     st.caption(f"Matched observations · TIC {meta['tic']} · {meta['pipeline']} · {meta['cadence_s']:g} s · {col}")
+    st.caption("This comparison groups loaded visits for one star with the same pipeline and cadence. Other visits are available separately under Observation.")
     sectors=st.multiselect("Sectors to compare",list(files),default=list(files))
     if not sectors:
         st.info("Choose at least one sector.")

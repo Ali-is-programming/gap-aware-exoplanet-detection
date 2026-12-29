@@ -111,12 +111,12 @@ if page==pages[5]:
                 st.markdown(body)
     st.stop()
 if page==pages[1]:
-    st.caption("Search across all sectors or choose one. Select a single SPOC or TESS-SPOC product per download. Use Sector comparison to analyze cached sectors together.")
+    st.caption("Search MAST for SPOC, TESS-SPOC and QLP light curves. Set the sector to 0 for all available visits. Download a product to add it to Observation.")
     st.caption("The public version uses Astroquery. Up to ten extra products can be added in each session.")
     with st.form("search"):
         a,b=st.columns([3,1])
         target=a.text_input("TIC number",f"TIC {s.get('target_hint',100100827)}",max_chars=16)
-        sector=b.number_input("Sector · 0 for all",0,999,0)
+        sector=b.number_input("Sector · 0 for all",0,9999,0)
         if st.form_submit_button("Search MAST",type="primary"):
             s.pop("products",None)
             try:
@@ -128,13 +128,16 @@ if page==pages[1]:
         if not s.products:
             st.warning("No matching light curves. Check the TIC or remove the sector filter.")
         else:
+            found=sorted({p["sector"] for p in s.products})
+            st.write(f"**{len(found)} sectors for TIC {s.products[0]['target']}** · " + ", ".join(map(str,found)))
             st.dataframe([{k:v for k,v in p.items() if k not in ("handle","uri")} for p in s.products])
-            choice=st.selectbox("Product",s.products,format_func=lambda p:p["product"])
+            choice=st.selectbox("Product",s.products,format_func=lambda p:f"S{p['sector']:02} · {p['pipeline']} · {p['seconds']:g} s · {p['product']}")
             if st.button("Download selected FITS",type="primary"):
                 try:
                     with st.spinner("Checking FITS headers and caching the original…"):
                         s.selected=archive.fetch(choice)
                         s.active=s.selected
+                        s.pop("sector_filter",None)
                     st.success("Ready. Open Light curves for the raw and processed samples.")
                 except Exception as exc:
                     trouble(exc)
@@ -145,22 +148,51 @@ if not files:
     st.stop()
 if s.get("selected") not in files:
     s.selected=next((p for p in files if "s0002-0000000100100827-" in p.name),files[0])
+# Read only the small metadata files when constructing the menu.
+catalog={p:json.loads(p.read_text(encoding="utf8")) for p in files}
+available=sorted({m["sector"] for m in catalog.values()})
+files.sort(key=lambda p:(catalog[p]["sector"],catalog[p]["tic"]!=100100827,catalog[p]["tic"],catalog[p]["pipeline"],catalog[p]["cadence_s"]))
 def label(path):
-    m=json.loads(path.read_text(encoding="utf8"))
+    m=catalog[path]
     name={233823679:"TOI-4478",100100827:"WASP-18",402026209:"WASP-4",22529346:"WASP-121"}.get(m['tic'],"")
-    return f"{name}  TIC {m['tic']}  ·  S{m['sector']:02}  ·  {m['pipeline']}  ·  {m['cadence_s']:g} s"
+    return f"S{m['sector']:02} · TIC {m['tic']} · {name+' · ' if name else ''}{m['pipeline']} · {m['cadence_s']:g} s"
+
+def focus_sector():
+    sec=s.sector_filter
+    if sec and s.get("active") not in [p for p in files if catalog[p]["sector"]==sec]:
+        # Keep the same star when it also has a visit in the requested sector.
+        matches=[p for p in files if catalog[p]["sector"]==sec]
+        old=catalog.get(s.get("active"),{})
+        s.active=next((p for p in matches if catalog[p]["tic"]==old.get("tic")),matches[0])
+        s.selected=s.active
+
 with st.sidebar:
     if s.get("active") not in files:
         s.active=s.selected
-    chosen=st.selectbox("Observation",files,format_func=label,key="active")
+    if s.get("sector_filter") not in (None,0,catalog[s.active]["sector"]):
+        s.sector_filter=0
+    st.caption(f"{len(files)} observations · {len(available)} sectors loaded")
+    sec=st.selectbox("Filter by sector",[0]+available,key="sector_filter",on_change=focus_sector,
+                     help="This filters all loaded stars. If the current star has no visit in that sector, another star is selected. Check the TIC before running a search.",
+                     format_func=lambda n:f"Sector {n}" if n else "All loaded sectors")
+    choices=[p for p in files if not sec or catalog[p]["sector"]==sec]
+    chosen=st.selectbox("Observation",choices,format_func=label,key="active")
     s.selected=chosen
+    current=catalog[chosen]
+    visits=sorted({m["sector"] for m in catalog.values() if m["tic"]==current["tic"]})
+    st.caption(f"TIC {current['tic']} · Loaded sectors " + ", ".join(map(str,visits)))
+    if page!=pages[1]:
+        st.button("Find more sectors in MAST",on_click=lambda: s.update(target_hint=current["tic"], page=pages[1]))
 try:
     df,meta=archive.load(chosen)
 except Exception as exc:
     trouble(exc)
     st.stop()
 with st.sidebar:
-    col=st.selectbox("Photometry",[v for v in ("PDCSAP_FLUX","SAP_FLUX") if v in df],key="photometry")
+    channels=archive.flux_options(df)
+    if s.get("photometry") not in channels:
+        s.photometry=channels[0]
+    col=st.selectbox("Photometry",channels,key="photometry")
     s.setdefault("quality_filter",True)
     strict=st.checkbox("Use QUALITY = 0 only",key="quality_filter")
     minutes=st.selectbox("Search bins · minutes",[10,5,15,20,0],key="bins",format_func=lambda x:str(x) if x else "Native cadence")
@@ -244,7 +276,10 @@ if page==pages[0]:
         st.write("A transit occurs when a planet passes in front of a star and blocks some of its light. TESS records repeated brightness measurements called a light curve. A dip can also come from an eclipsing binary, stellar activity or an instrument. A peak is a candidate for investigation.")
 
 elif page==pages[2]:
-    st.write("SAP sums background-corrected pixel flux in an aperture. PDCSAP includes pipeline corrections for systematic effects. Compare both before interpreting a dip.")
+    if meta["pipeline"]=="QLP":
+        st.write(f"QLP supplies {col} and its uncertainties. This is detrended relative brightness from full-frame images.")
+    else:
+        st.write("SAP sums background-corrected pixel flux in an aperture. PDCSAP includes pipeline corrections for systematic effects. Compare both before interpreting a dip.")
     show=st.checkbox("Draw uncertainty bars")
     graph(plots.raw(df,col,meta["flux_unit"],show))
     st.latex(r"f_i=F_i/\mathrm{median}(F)")

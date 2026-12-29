@@ -1,0 +1,18 @@
+{
+  "target": "380695355",
+  "pipeline": "QLP",
+  "seconds": 200.0,
+  "product": "hlsp_qlp_tess_ffi_s0101-0000000380695355_tess_v01_llc.fits",
+  "uri": "mast:HLSP/qlp/s0101/0000/0003/8069/5355/hlsp_qlp_tess_ffi_s0101-0000000380695355_tess_v01_llc.fits",
+  "engine": "MAST",
+  "tic": 380695355,
+  "sector": 101,
+  "cadence_s": 200.0,
+  "flux_unit": "relative flux",
+  "time_unit": "BTJD (BJD TDB - 2457000)",
+  "archive": "MAST / TESS",
+  "retrieved_utc": "2026-12-28T21:59:03.357999+00:00",
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/qlp/s0101/0000/0003/8069/5355/hlsp_qlp_tess_ffi_s0101-0000000380695355_tess_v01_llc.fits",
+  "sha256": "3491d61150e6b28459272c5ab56f5e3b3f418e2431d0066bd83ac9ef182b488e",
+  "columns_sha256": "9b80bb3da913ffc720a5f83559b081de31c50bfb8e6466f4a47c8fa7bbdc71cc"
+}

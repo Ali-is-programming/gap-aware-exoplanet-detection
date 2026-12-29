@@ -11,6 +11,8 @@ class Series:
 
 def prepare(df, meta, column="PDCSAP_FLUX", strict=True):
     """Finite positive error, no replacement samples, preserve raw row indices."""
+    if meta.get("pipeline")=="QLP" and column=="PDCSAP_FLUX" and column not in df:
+        column="DET_FLUX" if "DET_FLUX" in df else "KSPSAP_FLUX"
     a=df[["TIME",column,column+"_ERR","QUALITY"]].to_numpy(float)
     t,f,e,q=a.T
     valid=np.isfinite(a).all(axis=1)&(e>0)

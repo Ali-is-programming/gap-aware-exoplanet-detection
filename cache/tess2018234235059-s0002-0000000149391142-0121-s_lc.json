@@ -1,0 +1,18 @@
+{
+  "target": "149391142",
+  "pipeline": "SPOC",
+  "seconds": 120.0,
+  "product": "tess2018234235059-s0002-0000000149391142-0121-s_lc.fits",
+  "uri": "mast:TESS/product/tess2018234235059-s0002-0000000149391142-0121-s_lc.fits",
+  "engine": "MAST",
+  "tic": 149391142,
+  "sector": 2,
+  "cadence_s": 120.0,
+  "flux_unit": "e-/s",
+  "time_unit": "BTJD (BJD TDB - 2457000)",
+  "archive": "MAST / TESS",
+  "retrieved_utc": "2026-12-27T22:47:32+00:00",
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2018234235059-s0002-0000000149391142-0121-s_lc.fits",
+  "sha256": "c72885317e4fe7d4075b434bdea04ac4ab73218b9964ba41516c92de6e058928",
+  "columns_sha256": "673a916bf16604a5ecd00295612b040b490cad1a2f568ac5bc52e4453a9c2caf"
+}
