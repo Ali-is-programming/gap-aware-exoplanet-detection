@@ -83,6 +83,7 @@ if page==pages[12]:
     render(graph,download)
     st.stop()
 if page==pages[10]:
+    st.button("Open Adaptive v3.3 · Transit detection",on_click=go,args=("Transit detection",))
     lesson(graph)
     st.stop()
 if page==pages[11]:
@@ -209,7 +210,7 @@ except Exception as exc:
     st.stop()
 key=(meta["sha256"],col,strict,minutes)
 if key!=s.get("data_key"):
-    for k in ("analysis","experiment","report"):
+    for k in ("analysis","experiment","report","result33"):
         s.pop(k,None)
     s.data_key=key
 if page==pages[3]:
@@ -311,6 +312,9 @@ elif page==pages[3]:
 elif page==pages[4]:
     st.write("Search for repeated dips in the same processed observations. All peaks are automatic transit-like signals.")
     from src.adaptive_view import panel,demo
+    from src.adaptive33_view import render as run_adaptive
+    run_adaptive(bx,key,meta,graph,download,trouble)
+    st.subheader("Compare other search methods")
     st.caption("Run a search to see the Adaptive depth check for each signal, or try the example below.")
     demo()
     if s.pop("guided",False):
@@ -324,7 +328,7 @@ elif page==pages[4]:
         s.quick_report=True
     if fits:
         first=fits[0]
-        st.success(f"{first['method']} found a repeating dip every {first['period_d']:.5f} days, or {first['period_d']*24:.2f} hours. It blocks about {first['depth_ppm']/10000:.2f}% of the light for {first['duration_h']:.2f} hours per event.")
+        st.info(f"{first['method']} fitted a possible dip every {first['period_d']:.5f} days. Estimated depth {first['depth_ppm']:.0f} ppm over {first['duration_h']:.2f} hours. Check for variability and contamination.")
         st.caption("The folded graph below places the dips on top of each other. Look for a dip near zero. Compare with the catalog at the bottom of this page.")
         st.button("Make my report",on_click=quick_report,type="primary")
     with st.form("period"):
