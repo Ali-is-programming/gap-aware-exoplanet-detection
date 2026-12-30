@@ -15,7 +15,7 @@ h1,h2,h3{letter-spacing:-.035em}
 .eyebrow{color:#63d7c9;letter-spacing:.18em;font:bold 12px monospace}
 </style>""",unsafe_allow_html=True)
 pages=["Dashboard","Observation explorer","Light curves","Observation gaps","Transit detection","Model laboratory","Injection & recovery","Literature","Scientific reports","Sector comparison","Start here","Research results","Phase 13 · Local model","Phase 14 · 50 stars"]
-navigation = [pages[10],"Planet hunter","500-star validation",pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]]
+navigation = [pages[10],"Adaptive v3.4","Planet hunter","500-star validation",pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]]
 def open_section():
     s.page = s.section_picker
 
@@ -83,6 +83,7 @@ if page==pages[12]:
     render(graph,download)
     st.stop()
 if page==pages[10]:
+    st.button("Open Adaptive v3.4",on_click=go,args=("Adaptive v3.4",),type="primary")
     st.button("Open Adaptive v3.3 · Transit detection",on_click=go,args=("Transit detection",))
     lesson(graph)
     st.stop()
@@ -210,7 +211,7 @@ except Exception as exc:
     st.stop()
 key=(meta["sha256"],col,strict,minutes)
 if key!=s.get("data_key"):
-    for k in ("analysis","experiment","report","result33"):
+    for k in ("analysis","experiment","report","result33","result34"):
         s.pop(k,None)
     s.data_key=key
 if page==pages[3]:
@@ -234,6 +235,10 @@ methods=["BLS","TLS","Segment"]
 from src.local_gls import VARIANTS
 all_methods=methods+list(VARIANTS)
 
+if page=="Adaptive v3.4":
+    from src.adaptive34_view import render
+    render(meta,bx,col,strict,key,graph,download,trouble)
+    st.stop()
 if page==pages[9]:
     from src.sector_view import render
     try:
@@ -311,6 +316,7 @@ elif page==pages[3]:
 
 elif page==pages[4]:
     st.write("Search for repeated dips in the same processed observations. All peaks are automatic transit-like signals.")
+    st.button("Predict another sector with Adaptive v3.4",on_click=go,args=("Adaptive v3.4",))
     from src.adaptive_view import panel,demo
     from src.adaptive33_view import render as run_adaptive
     run_adaptive(bx,key,meta,graph,download,trouble)
