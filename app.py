@@ -15,7 +15,7 @@ h1,h2,h3{letter-spacing:-.035em}
 .eyebrow{color:#63d7c9;letter-spacing:.18em;font:bold 12px monospace}
 </style>""",unsafe_allow_html=True)
 pages=["Dashboard","Observation explorer","Light curves","Observation gaps","Transit detection","Model laboratory","Injection & recovery","Literature","Scientific reports","Sector comparison","Start here","Research results","Phase 13 · Local model","Phase 14 · 50 stars"]
-navigation = [pages[10],"Adaptive v3.4","10,000-star survey","Planet hunter","500-star validation",pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]]
+navigation = [pages[10],"Adaptive v3.5","Adaptive v3.4","10,000-star survey","Planet hunter","500-star validation",pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]]
 def open_section():
     s.page = s.section_picker
 
@@ -87,7 +87,8 @@ if page==pages[12]:
     render(graph,download)
     st.stop()
 if page==pages[10]:
-    st.button("Open Adaptive v3.4",on_click=go,args=("Adaptive v3.4",),type="primary")
+    st.button("Open Adaptive v3.5",on_click=go,args=("Adaptive v3.5",),type="primary")
+    st.button("Open Adaptive v3.4",on_click=go,args=("Adaptive v3.4",))
     st.button("Open Adaptive v3.3 · Transit detection",on_click=go,args=("Transit detection",))
     st.button("Browse the 10,000-star survey",on_click=go,args=("10,000-star survey",))
     lesson(graph)
@@ -225,6 +226,10 @@ if page==pages[3]:
     if s.threshold!=before:
         s.pop("report",None)
 gap,stats=gaps(x,s.get("threshold",1.))
+if page=="Adaptive v3.5":
+    from src.pixel35_view import render as render35
+    render35(meta,bx,key,graph,download,trouble)
+    st.stop()
 st.caption(f"OBSERVED   /   {label(chosen)}   /   {col}   /   {meta['archive']}")
 def metrics():
     for c,(name,val) in zip(st.columns(4),[
@@ -321,6 +326,7 @@ elif page==pages[3]:
 
 elif page==pages[4]:
     st.write("Search for repeated dips in the same processed observations. All peaks are automatic transit-like signals.")
+    st.button("Check the pixels with Adaptive v3.5",on_click=go,args=("Adaptive v3.5",))
     st.button("Predict another sector with Adaptive v3.4",on_click=go,args=("Adaptive v3.4",))
     from src.adaptive_view import panel,demo
     from src.adaptive33_view import render as run_adaptive

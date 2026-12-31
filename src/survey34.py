@@ -30,6 +30,7 @@ def survey(download,go):
     }
     if len(a)==1:
         row=a.iloc[0]
+        if row.tic==267667621:st.warning("False positive in the Kepler catalog. The review flag records only the initial screening result.")
         st.subheader(f"TIC {int(row.tic)}")
         st.write(f"Single-sector period in S{int(row.sector):02d} **{row.period_days:.7f} days**. Event check / {row.event_check}.")
         visits=pd.read_csv(Path(__file__).with_name("followup34.csv"))
@@ -63,7 +64,7 @@ def survey(download,go):
     st.write("**TIC 98931792** showed a dip near 1.917 days in four QLP observations. The same prediction failed in two SPOC reductions. The strongest dimming pixel in S41 lands 5.2 arcseconds from a Gaia eclipsing binary with a matching period. Contamination is the leading explanation.")
     st.image(str(Path(__file__).with_name("missing_light.png")),width="stretch")
     st.caption("A and B use the same detector pixels. Panel B shows what vanishes during the predicted dips. Panel C compares two equal-sized regions at those times.")
-    st.write("**TIC 267667621** is a different case. Six QLP sectors show a roughly 4.1574-day dip. The signal was already in the TESS pipeline. Its grazing shape and position need further checks before assigning a cause.")
+    st.write("**TIC 267667621** is [KOI-258.01](https://exoplanetarchive.ipac.caltech.edu/overview/KOI-258). Kepler flagged this 4.157439-day signal as a stellar-eclipse false positive. See Adaptive v3.5 for the second dip and five TESS pixel maps.")
     with st.expander("How to interpret the table"):
         st.write("The first 2,000 targets use SPOC and the additional 8,000 use QLP. One identifier was retained per group of positions linked within one arcsecond. Selection rules differ. The two groups cannot be used to compare planet occurrence. Each fit uses measured samples only.")
         st.write("Period and depth describe the selected box in one sector. A negative depth is a brightening at the predicted times. Wide signals skip the timing fit. Score is a depth-to-error ratio. The review flag requires the original event screen, the wave test and a repeated dip after the timing check.")
