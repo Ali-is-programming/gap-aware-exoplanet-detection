@@ -1,0 +1,9 @@
+tic,original_sector,pixel_sector,pixel_check,pixel_windows,qlp_sectors,prior_days,refit_days,test_sector,test_score,prediction,blind_days,blind_result
+22647078,34,33,Edge of cutout,19,5,1.2332149,1.2345934,88,1.7649283,inconclusive,2.4650211,Eclipse check
+391948473,38,37,Unresolved,4,10,4.3292717,4.3163228,98,-0.4854675,inconclusive,0.9673926,Weak training support
+169396756,32,5,Unresolved,37,2,0.6519398,0.6519398,98,0.575768,inconclusive,0.8710214,Eclipse check
+17513146,44,43,Unresolved,27,4,0.7886691,0.7877889,71,-0.243252,inconclusive,0.7877788,Prediction inconclusive
+201292296,28,29,Edge of cutout,22,4,0.9346187,0.9357931,69,1.5901266,inconclusive,1.251659,Prediction inconclusive
+244173838,42,43,Unresolved,5,3,3.024192,3.0314675,70,-0.9107389,inconclusive,0.7531515,Prediction inconclusive
+32036415,34,33,Edge of cutout,4,8,4.8368794,4.8224121,97,0.8353751,inconclusive,0.6260513,Weak training support
+415369418,32,5,Unresolved,7,6,3.202072,3.1988324,71,-0.1215902,inconclusive,6.3842678,Prediction inconclusive

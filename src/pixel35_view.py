@@ -177,7 +177,7 @@ def render(meta,bx,key,graph,download,trouble):
     st.subheader(f"Selected TIC {meta['tic']} / Sector {meta['sector']}")
     st.caption("Choose the target and sector in the sidebar. The automated search runs on the selected light curve. The pixel test always uses quality-zero SPOC exposures in the same sector.")
     st.caption("A second search chooses one variable pixel at least two pixels away, then searches its surrounding aperture over 0.4 to 10 days, limited to one third of the time span. A warning needs a repeated dip and a stable displaced position. This extra screen can miss blends.")
-    method=st.selectbox("Timing source",["Find dips automatically","Use my period and epoch","Use the last v3.4 fit"])
+    method=st.selectbox("Timing source",["Find dips automatically","Use my period and epoch","Use the last v3.4 fit","Use the last v3.6 fit"])
     x=bin_time(bx,10)
     t0=float(x.t[0]);r=None
     if method.startswith("Find"):
@@ -193,6 +193,14 @@ def render(meta,bx,key,graph,download,trouble):
         t=b.number_input("Midpoint (BTJD)",value=t0,format="%.6f")
         d=c.number_input("Duration (hours)",.6,12.,2.,format="%.3f")/24
         extra=(p,t,d)
+    elif method.endswith('v3.6 fit'):
+        last=st.session_state.get('result36')
+        if last is None or last[0][0]!=key:
+            st.info('Run Adaptive v3.6 on this observation first.')
+            return
+        m=last[1]
+        extra=(m['period'],m['epoch'],m['width'])
+        st.caption(f"Using {extra[0]:.7f} days from the last v3.6 run.")
     else:
         last=st.session_state.get('result34')
         if last is None or last[0][0]!=key:
