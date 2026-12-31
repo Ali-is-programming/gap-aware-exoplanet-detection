@@ -15,7 +15,7 @@ def survey(download,go):
     c2.metric("Initial review list",int(a.review.sum()))
     c3.metric("New planets confirmed",0)
     st.info("Review means a dip passed the first screens. Known binaries, stellar variability, contaminated light and instrument effects can pass. A period is a timing estimate, never a planet probability.")
-    t=st.text_input("Find a TIC number",placeholder="Try 320913313 or 98931792").strip().upper().removeprefix("TIC").strip()
+    t=st.text_input("Find a TIC number",placeholder="Try 267667621 or 98931792").strip().upper().removeprefix("TIC").strip()
     c1,c2=st.columns(2)
     mode=c1.selectbox("Show",["All stars","Initial review list","Alternating depths","Midway dip","Too few events"])
     pipeline=c2.selectbox("Data source",["Both","QLP","SPOC"])
@@ -24,13 +24,39 @@ def survey(download,go):
     if mode=="Initial review list":a=a[a.review]
     elif mode!="All stars":a=a[a.event_check==mode.lower()]
     if pipeline!="Both":a=a[a.pipeline==pipeline]
-    st.caption(f"{len(a):,} matching stars. Scroll the table sideways for catalog flags. The download contains the filtered rows.")
+    cases={
+        "380695355":("4.954857","S38 and S64 favor light lost about 13 arcseconds south, near TIC 380695326. In S37 the position is ambiguous. The neighbor could explain the wide-aperture dip if about 17% of its light disappeared. The host is unresolved."),
+        "412460614":("2.896925","S61 and S87 favor the target. S88 favors TIC 745877716, only 1.51 arcseconds away. Either star could supply the missing light. Observations with finer spatial resolution are needed.")
+    }
+    if len(a)==1:
+        row=a.iloc[0]
+        st.subheader(f"TIC {int(row.tic)}")
+        st.write(f"Single-sector period in S{int(row.sector):02d} **{row.period_days:.7f} days**. Event check / {row.event_check}.")
+        visits=pd.read_csv(Path(__file__).with_name("followup34.csv"))
+        found=visits[visits.tic==row.tic]
+        if len(found):
+            v=found.iloc[0]
+            if pd.notna(v.sector):
+                st.write(f"Period used to predict S{int(v.sector):02d} **{v.days:.7f} days**. This fit excluded the test sector.")
+                if v.events>0:
+                    st.info(f"**{v.verdict.capitalize()}** in S{int(v.sector):02d}. {int(v.positive)} of {int(v.events)} measured events were dimmer. Mean depth {v.depth_ppm:,.0f} ppm.")
+                else:st.info("No usable events at the predicted times in the test sector.")
+            else:st.info("No separate usable QLP sector was available for a prediction.")
+            st.caption(f"Repeated dip in {int(v.QLP_hits)} of {int(v.QLP)} QLP observations and {int(v.SPOC_hits)} of {int(v.SPOC)} SPOC observations. Counts include fit sectors. The pipelines can use the same exposure.")
+            if row.gaia_warning=="match":st.warning("A nearby Gaia binary matches this period or a simple multiple. Check its position before interpreting the signal.")
+            download(found,"TIC"+str(int(row.tic))+"-followup.csv")
+        st.caption("1 matching star. The survey row below reports the single-sector fit.")
+    elif len(a)>1:st.caption(f"{len(a):,} matching stars. Scroll the table sideways for catalog flags. The download contains the filtered rows.")
     if len(a):
         st.dataframe(a,hide_index=True,height=min(420,40+36*len(a)),column_config={
             'tic':st.column_config.NumberColumn('TIC',format='%d'),
             'period_days':st.column_config.NumberColumn('Period (days)',format='%.7f'),
             'depth_ppm':st.column_config.NumberColumn('Depth (ppm)',format='%.1f')})
         download(a,'TESS-v34-selection.csv')
+    elif t in cases:
+        period,note=cases[t]
+        st.subheader(f"TIC {t} / {period} days")
+        st.info("Separate pixel investigation outside the 10,000-star survey. "+note)
     else:st.warning("No match. Clear filters or use Observation explorer for other stars.")
     st.subheader("What can fool the search?")
     st.write("**TIC 320913313** has similar dips about every 2.7346 days. A [binary catalog](https://tessebs.villanova.edu/320913313) lists an orbit twice as long. Two eclipses can look like two orbits.")
