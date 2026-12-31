@@ -37,7 +37,7 @@ def render(meta,bx,col,strict,key,graph,download,trouble):
     st.write("**Can one observation predict the next dips?** Find a period, refine it using selected sectors, then check a separate sector at the predicted times.")
     st.caption("Quick demo  /  Select WASP-18 in S02, keep the defaults and run the test. WASP-18 b is a known planet.")
     with st.expander("Two real examples of possible contamination"):
-        st.markdown("**TIC 380695355**  /  At 4.955 days, the missing light in S38 and S64 fits a faint neighbor 13.2 arcseconds south better than the target. S37 is ambiguous.\n\n**TIC 412460614**  /  At 2.897 days, S61 and S87 favor the target while S88 favors a neighbor just 1.51 arcseconds away. TESS alone has not resolved which star varies.")
+        st.markdown("**TIC 380695355**  /  At 4.955 days, the missing light in S38 and S64 fits sources around 13 arcseconds south better than the target. More than one source lies there. S37 is ambiguous.\n\n**TIC 412460614**  /  At 2.897 days, S61 and S87 favor the target while S88 favors a neighbor just 1.51 arcseconds away. TESS alone has not resolved which star varies.")
         st.caption("Tested with TESS pixel files, calibrated camera response templates and Gaia positions. These examples are research notes, independent of your current selection.")
     if x.step>1/96+1.e-9 or limit<.60:
         st.info("Select 10 or 15 minute bins and a longer observation with native exposures no longer than 15 minutes.")
@@ -86,10 +86,10 @@ def render(meta,bx,col,strict,key,graph,download,trouble):
     a.metric("Starting period",f"{m['seed_days']:.6f} d")
     b.metric("Selected period",f"{m['period']:.6f} d")
     c.metric("Change per orbit",f"{(m['period']-m['seed_days'])*86400:+.1f} s")
-    st.caption(f"v3.3 wave check / {seed['label']}  ?  Multiple check / {seed['correction']}  ?  v3.4 / {m['action']}")
+    st.caption(f"v3.3 wave check / {seed['label']}  /  Multiple check / {seed['correction']}  /  v3.4 / {m['action']}")
     if hold is None:st.warning("No separate test. The displayed dip was measured on the same data used to fit it.")
     else:
-        st.info(f"**S{hold:02d} prediction / {last.verdict}**  ?  {last.positive} of {last.events} usable windows show less light at the predicted time. The test sector did not change the period.")
+        st.info(f"**S{hold:02d} prediction / {last.verdict}**  /  {last.positive} of {last.events} usable windows show less light at the predicted time. The test sector did not change the period.")
     if any(table[table.role=="fit"].verdict!="repeated dip"):
         st.warning("At least one fit sector lacks a clean repeat. Treat this schedule as uncertain.")
     if hold is not None and last.verdict=="repeated dip" and table.iloc[0].depth_ppm>0 and not .45<=last.depth_ppm/table.iloc[0].depth_ppm<=2.2:
@@ -114,6 +114,26 @@ def render(meta,bx,col,strict,key,graph,download,trouble):
         state.pop("field34",None)
         try:state.field34=(tic,field(tic))
         except Exception:st.warning("The catalog query failed. Nearby stars remain unchecked.")
+    if state.get("field34",(None,))[0]==tic:
+        from .nearby34 import lookup,compare
+        field_rows=state.field34[1]
+        main=field_rows[field_rows.ID==str(tic)].iloc[0]
+        st.caption("Wider search / Gaia DR3 covers up to the 300 brightest sources with G below 19.5 within 150 arcseconds. A matching period warns of a possible binary. Pixel measurements are needed to locate it.")
+        if st.button("Compare periods with Gaia binaries"):
+            state.pop("gaia34",None)
+            try:
+                with st.spinner("Checking published binary periods..."):
+                    state.gaia34=(tic,lookup(main.ra,main.dec))
+            except Exception:st.warning("Gaia could not be checked. Binary risk is unknown.")
+        if state.get("gaia34",(None,))[0]==tic:
+            data=state.gaia34[1]
+            matches=compare(data,m["period"])
+            st.caption(f"{len(data)} sources checked. A match means within 0.5% of the selected period or a factor of two or three in either direction. Catalog coverage is incomplete.")
+            if len(data)>=300:st.warning("Crowded field. The source limit was reached.")
+            if matches.match.any():st.warning("Possible binary contamination. Compare the source position with a difference image.")
+            else:st.info("No matching cataloged binary in these rows. Other sources can still cause the dip.")
+            if len(matches):st.dataframe(matches.round(6),hide_index=True)
+            st.markdown("[Gaia DR3 eclipsing binary table](https://gaia.aip.de/metadata/gaiadr3/vari_eclipsing_binary/)")
     if state.get("field34",(None,))[0]==tic and table.iloc[0].depth_ppm>0:
         v=budget(state.field34[1],tic,table.iloc[0].depth_ppm)
         st.write("Required eclipse is the fraction of a neighbor's light that would have to disappear to explain the first sector's dip. Exact duplicate positions are excluded. The estimate assumes two stars, equal aperture throughput and uncorrected total flux. Values above 100% exceed that simple budget. Corrected flux, incomplete catalogs and different apertures can change this estimate.")

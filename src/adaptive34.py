@@ -68,6 +68,7 @@ def fit(training,p,t,d):
     ratio=float(power[far].max()/power[best]) if far.any() else 0.
     out['ratio']=ratio
     if best in (0,len(q)-1):out['action']="edge of search - seed retained"
+    elif d>=.25*q[best]:out["action"]="trial too broad - seed retained"
     elif ratio>=.97:out['action']="competing cycle counts - seed retained"
     else:
         pp=float(q[best]);tt=float(at+shift[best])

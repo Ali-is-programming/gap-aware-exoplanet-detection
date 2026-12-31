@@ -15,7 +15,7 @@ h1,h2,h3{letter-spacing:-.035em}
 .eyebrow{color:#63d7c9;letter-spacing:.18em;font:bold 12px monospace}
 </style>""",unsafe_allow_html=True)
 pages=["Dashboard","Observation explorer","Light curves","Observation gaps","Transit detection","Model laboratory","Injection & recovery","Literature","Scientific reports","Sector comparison","Start here","Research results","Phase 13 · Local model","Phase 14 · 50 stars"]
-navigation = [pages[10],"Adaptive v3.4","Planet hunter","500-star validation",pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]]
+navigation = [pages[10],"Adaptive v3.4","10,000-star survey","Planet hunter","500-star validation",pages[13],pages[12],pages[0],pages[1],pages[2],pages[3],pages[4],pages[9],pages[6],pages[8],pages[11],pages[5],pages[7]]
 def open_section():
     s.page = s.section_picker
 
@@ -70,6 +70,10 @@ def show_experiment(df):
     download(stats,"summary.csv")
 
 from src.guide import lesson,findings,go
+if page=="10,000-star survey":
+    from src.survey34 import survey
+    survey(download,go)
+    st.stop()
 if page in ("Planet hunter","500-star validation"):
     from src.research_view import hunt,board
     (hunt if page=="Planet hunter" else board)(graph,download)
@@ -85,6 +89,7 @@ if page==pages[12]:
 if page==pages[10]:
     st.button("Open Adaptive v3.4",on_click=go,args=("Adaptive v3.4",),type="primary")
     st.button("Open Adaptive v3.3 · Transit detection",on_click=go,args=("Transit detection",))
+    st.button("Browse the 10,000-star survey",on_click=go,args=("10,000-star survey",))
     lesson(graph)
     st.stop()
 if page==pages[11]:

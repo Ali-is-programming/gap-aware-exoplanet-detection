@@ -1,0 +1,47 @@
+"""Read-only snapshot of measured survey results. No per-visitor archive calls."""
+from pathlib import Path
+import pandas as pd
+import streamlit as st
+
+@st.cache_data(show_spinner=False)
+def read_table():
+    return pd.read_csv(Path(__file__).with_name('survey34.csv.gz'))
+
+def survey(download,go):
+    a=read_table()
+    st.write("Search the measured signals from the Adaptive v3.4 survey. Each row starts with a single TESS observation of a different star.")
+    c1,c2,c3=st.columns(3)
+    c1.metric("Distinct stars",f"{a.tic.nunique():,}")
+    c2.metric("Initial review list",int(a.review.sum()))
+    c3.metric("New planets confirmed",0)
+    st.info("Review means a dip passed the first screens. Known binaries, stellar variability, contaminated light and instrument effects can pass. A period is a timing estimate, never a planet probability.")
+    t=st.text_input("Find a TIC number",placeholder="Try 320913313 or 98931792").strip().upper().removeprefix("TIC").strip()
+    c1,c2=st.columns(2)
+    mode=c1.selectbox("Show",["All stars","Initial review list","Alternating depths","Midway dip","Too few events"])
+    pipeline=c2.selectbox("Data source",["Both","QLP","SPOC"])
+    if t:
+        a=a[a.tic.astype(str)==t]
+    if mode=="Initial review list":a=a[a.review]
+    elif mode!="All stars":a=a[a.event_check==mode.lower()]
+    if pipeline!="Both":a=a[a.pipeline==pipeline]
+    st.caption(f"{len(a):,} matching stars. Scroll the table sideways for catalog flags. The download contains the filtered rows.")
+    if len(a):
+        st.dataframe(a,hide_index=True,height=min(420,40+36*len(a)),column_config={
+            'tic':st.column_config.NumberColumn('TIC',format='%d'),
+            'period_days':st.column_config.NumberColumn('Period (days)',format='%.7f'),
+            'depth_ppm':st.column_config.NumberColumn('Depth (ppm)',format='%.1f')})
+        download(a,'TESS-v34-selection.csv')
+    else:st.warning("No match. Clear filters or use Observation explorer for other stars.")
+    st.subheader("What can fool the search?")
+    st.write("**TIC 320913313** has similar dips about every 2.7346 days. A [binary catalog](https://tessebs.villanova.edu/320913313) lists an orbit twice as long. Two eclipses can look like two orbits.")
+    st.write("**TIC 98931792** showed a dip near 1.917 days in four QLP observations. The same prediction failed in two SPOC reductions. The strongest dimming pixel in S41 lands 5.2 arcseconds from a Gaia eclipsing binary with a matching period. Contamination is the leading explanation.")
+    st.image(str(Path(__file__).with_name("missing_light.png")),width="stretch")
+    st.caption("A and B use the same detector pixels. Panel B shows what vanishes during the predicted dips. Panel C compares two equal-sized regions at those times.")
+    st.write("**TIC 267667621** is a different case. Six QLP sectors show a roughly 4.1574-day dip. The signal was already in the TESS pipeline. Its grazing shape and position need further checks before assigning a cause.")
+    with st.expander("How to interpret the table"):
+        st.write("The first 2,000 targets use SPOC and the additional 8,000 use QLP. One identifier was retained per group of positions linked within one arcsecond. Selection rules differ. The two groups cannot be used to compare planet occurrence. Each fit uses measured samples only.")
+        st.write("Period and depth describe the selected box in one sector. A negative depth is a brightening at the predicted times. Wide signals skip the timing fit. Score is a depth-to-error ratio. The review flag requires the original event screen, the wave test and a repeated dip after the timing check.")
+        st.write("The planet flag compares the initial schedule with nearby NASA planet and TOI periods, including common multiples. Prior TCE means an earlier pipeline alert on the TIC, possibly at another period. Binary catalog checks are selective. Gaia warnings compare the signal with published binary periods within 150 arcseconds, allowing multiples and a 0.5% tolerance. The additional sector test uses a separately refined schedule, so its period can differ from the single-sector period. An empty result cannot establish novelty.")
+        st.markdown("[TESS QLP data](https://archive.stsci.edu/hlsp/qlp)  /  [MAST](https://mast.stsci.edu/)  /  [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)")
+    st.caption("Survey rows are saved measurements. To run a new analysis, load the TIC and its sectors in Observation explorer first.")
+    st.button("Open Observation explorer",on_click=go,args=("Observation explorer",))
